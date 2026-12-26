@@ -18,10 +18,11 @@ void vision_task(void *arg);
  */
 typedef struct {
   int ink_px;  // số điểm mực sau ngưỡng (mask thô)
-  int cc_area; // diện tích component lớn nhất
+  int cc_area; // 1 chữ: diện tích CC lớn nhất / 1 dòng: nhóm to nhất
   int bbox_w;  // bề rộng chữ trong ROI
   int bbox_h;  // bề cao chữ trong ROI
   int thin;    // 1 = nét mảnh -> bỏ qua erode/dilate (chữ in từ Word)
+  int n_chars; // chế độ 1 dòng: số ký tự tách được trong khung gần nhất
 } vision_stats_t;
 
 /**
@@ -70,3 +71,31 @@ void vision_set_input_flip_h(int v);
  * Lấy trạng thái lật ngang đầu vào (0 hoặc 1).
  */
 int vision_get_input_flip_h(void);
+
+/**
+ * Chế độ nhận diện: OCR_MODE_SINGLE (1 chữ ô vuông) hoặc OCR_MODE_LINE
+ * (1 dòng nhiều chữ - tách CC rồi lắp chuỗi). Đổi chế độ tự xoá kết quả cũ.
+ */
+void vision_set_ocr_mode(int mode);
+
+/**
+ * Lấy chế độ nhận diện hiện tại (OCR_MODE_SINGLE hoặc OCR_MODE_LINE).
+ */
+int vision_get_ocr_mode(void);
+
+/**
+ * Yêu cầu "chụp": xử lý nốt 1 khung có chữ rồi ĐÓNG BĂNG kết quả
+ * (vision_task dừng cập nhật tới khi vision_unfreeze()). Dùng cho nút
+ * "Nhận diện" trên web.
+ */
+void vision_capture_request(void);
+
+/**
+ * Bỏ đóng băng -> nhận diện live trở lại.
+ */
+void vision_unfreeze(void);
+
+/**
+ * Trạng thái đóng băng hiện tại (true = đang giữ kết quả chụp).
+ */
+bool vision_is_frozen(void);

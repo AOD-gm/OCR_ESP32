@@ -1,0 +1,7 @@
+BANG DO DOI CHUNG PHAN CUNG THUC TE TREN ESP32-S3-N16R8 (CPU 240MHz, -O2, ESP-NN, n=100, KHONG CACHE)
+Model      | Model KB |   Bin KB | ArenaCfg |  ArenaUsed |  BootFree |   RunFree |  Mean ms |  p50 ms |  p95 ms
+------------------------------------------------------------------------------------------------------------
+char_S     |    113.1 |   1102.0 |     64KB |     35.8KB |   223.5KB |    92.1KB |    19.49 |   19.39 |   20.17
+char_M_ft  |    208.2 |   1197.0 |     96KB |     44.4KB |   191.5KB |    60.1KB |    44.78 |   44.82 |   45.35
+char_L     |    217.4 |   1206.3 |    112KB |     52.2KB |   175.5KB |    44.1KB |    55.27 |   55.31 |   55.78
+char_XL    |    255.8 |   1244.7 |    112KB |     52.5KB |   175.5KB |    44.1KB |    58.08 |   58.14 |   58.67

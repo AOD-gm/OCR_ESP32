@@ -33,5 +33,18 @@ typedef struct {
 
 void camera_app_stats(camera_stats_t *out);
 
+// Tinh chinh sensor (brightness/contrast/sharpness -3..3, denoise 0..8, ae -5..5)
+typedef struct {
+  int brightness;
+  int contrast;
+  int sharpness;
+  int denoise;
+  int ae_level;
+} camera_tuning_t;
+
+void camera_app_get_tuning(camera_tuning_t *out);
+// Ap dung + luu lai; gia tri duoc clamp ve mien hop le
+void camera_app_set_tuning(const camera_tuning_t *in);
+
 // Task gọi sau mỗi lần esp_camera_fb_get() để cập nhật thống kê
 void camera_app_note_fb(bool ok);

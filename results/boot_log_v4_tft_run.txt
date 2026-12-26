@@ -1,0 +1,60 @@
+﻿[LINE] ink=8098 grp=5 n=5 "gLrrB" th=50
+=== DAY: "gLrrE"  (5 chu, conf TB 68.1%, infer 88ms) ===
+[LINE] ink=8428 grp=5 n=5 "aLrrE" th=50
+[LINE] ink=8025 grp=5 n=5 "aLrrB" th=50
+[LINE] ink=8268 grp=5 n=5 "aLrrE" th=50
+=== DAY: "aLrrE"  (5 chu, conf TB 64.3%, infer 44ms) ===
+[LINE] ink=8131 grp=5 n=5 "qLrrB" th=50
+[LINE] ink=8317 grp=4 n=4 "MPrE" th=50
+[LINE] ink=8082 grp=5 n=5 "qLPrE" th=50
+[LINE] ink=8353 grp=5 n=5 "gLPrE" th=50
+[LINE] ink=8397 grp=5 n=5 "qLPrE" th=50
+[LINE] ink=8055 grp=5 n=5 "gLPrE" th=50
+=== DAY: "gLPrE"  (5 chu, conf TB 74.8%, infer 132ms) ===
+[LINE] ink=8075 grp=5 n=5 "qLPrE" th=50
+[LINE] ink=8469 grp=4 n=4 "MPrE" th=50
+[LINE] ink=8381 grp=5 n=5 "gIPrE" th=50
+[LINE] ink=8289 grp=4 n=4 "MPrE" th=50
+[LINE] ink=8396 grp=5 n=5 "qLPrE" th=50
+[LINE] ink=8247 grp=4 n=4 "grrE" th=50
+[LINE] ink=8256 grp=5 n=5 "gLPrB" th=50
+[LINE] ink=8253 grp=4 n=4 "gPrE" th=50
+[LINE] ink=8174 grp=5 n=5 "gIPrE" th=50
+[LINE] ink=8571 grp=4 n=4 "MPrE" th=50
+[LINE] ink=8054 grp=4 n=4 "gPrE" th=50
+[LINE] ink=8638 grp=4 n=4 "MPrK" th=50
+[LINE] ink=8229 grp=4 n=4 "gPrE" th=50
+[LINE] ink=8182 grp=4 n=4 "MPrE" th=50
+=== DAY: "MPrE"  (4 chu, conf TB 86.7%, infer 87ms) ===
+[LINE] ink=8119 grp=5 n=5 "gIPrE" th=50
+[LINE] ink=0 n=0
+[LINE] ink=1829 grp=1 n=1 "t" th=50
+[LINE] ink=3189 grp=2 n=2 "Lf" th=50
+[LINE] ink=2169 grp=3 n=3 "qTg" th=50
+[LINE] ink=1695 grp=2 n=2 "HF" th=50
+[LINE] ink=4429 grp=2 n=2 "5H" th=50
+[LINE] ink=4211 grp=4 n=4 "TLVI" th=50
+[LINE] ink=5055 grp=2 n=2 "IT" th=50
+[LINE] ink=3527 grp=3 n=3 "1HJ" th=50
+[LINE] ink=4848 grp=1 n=1 "M" th=50
+[LINE] ink=4292 grp=2 n=2 "Wg" th=50
+[LINE] ink=5150 grp=2 n=2 "fT" th=50
+[LINE] ink=4616 grp=3 n=3 "LTI" th=50
+[LINE] ink=1184 grp=3 n=3 "17t" th=50
+[LINE] ink=811 grp=2 n=2 "YI" th=50
+[LINE] ink=163 grp=2 n=2 "ZL" th=50
+[LINE] ink=436 grp=2 n=2 "tt" th=50
+[LINE] ink=207 grp=2 n=2 "ZE" th=50
+[LINE] ink=476 grp=1 n=1 "G" th=50
+[LINE] ink=222 grp=2 n=2 "tI" th=50
+[LINE] ink=207 grp=2 n=2 "ZF" th=50
+[LINE] ink=12 n=0
+[LINE] ink=682 grp=4 n=4 "TZII" th=50
+[LINE] ink=544 grp=4 n=4 "JHBJ" th=50
+[LINE] ink=1832 grp=4 n=4 "RITa" th=50
+[LINE] ink=699 grp=1 n=1 "B" th=50
+[BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=73.6/74.2/74.6ms pre=75.8/78.3/79.3ms inf=121.4/132.1/220.4ms tot=275.5/279.4/377.7ms (mean/p50/p95)
+[LINE] ink=541 grp=4 n=4 "MqZY" th=50
+[LINE] ink=1439 grp=3 n=3 "WLA" th=50
+[LINE] ink=732 grp=2 n=2 "Pd" th=50
+[LINE] ink=1147 grp=3 n=3 "EFd" th=50

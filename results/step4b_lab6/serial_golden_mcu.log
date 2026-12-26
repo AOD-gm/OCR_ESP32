@@ -1,0 +1,169 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10d0
+load:0x403c8700,len:0xc88
+load:0x403cb700,len:0x2dcc
+entry 0x403c8900
+I (24) boot: ESP-IDF v5.5.6-dirty 2nd stage bootloader
+I (25) boot: compile time Dec 21 2026 12:24:24
+I (25) boot: chip revision: v0.2
+I (25) boot.esp32s3: Boot SPI Speed : 80MHz
+I (29) boot.esp32s3: SPI Mode       : DIO
+I (33) boot.esp32s3: SPI Flash Size : 16MB
+I (37) boot: Partition Table:
+I (39) boot: ## Label            Usage          Type ST Offset   Length
+I (46) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (52) boot:  1 otadata          OTA data         01 00 0000f000 00002000
+I (59) boot:  2 app0             OTA app          00 10 00020000 00400000
+I (65) boot:  3 app1             OTA app          00 11 00420000 00400000
+I (72) boot:  4 storage          Unknown data     01 82 00820000 00600000
+I (79) esp_image: segment 0: paddr=00020020 vaddr=3c0c0020 size=573a8h (357288) map
+I (150) esp_image: segment 1: paddr=000773d0 vaddr=3fc9bf00 size=06da4h ( 28068) load
+I (156) esp_image: segment 2: paddr=0007e17c vaddr=40374000 size=01e9ch (  7836) load
+I (158) esp_image: segment 3: paddr=00080020 vaddr=42000020 size=b721ch (750108) map
+I (296) esp_image: segment 4: paddr=00137244 vaddr=40375e9c size=16024h ( 90148) load
+I (316) esp_image: segment 5: paddr=0014d270 vaddr=50000000 size=00020h (    32) load
+I (326) boot: Loaded app from partition at offset 0x20000
+I (332) octal_psram: vendor id    : 0x0d (AP)
+I (332) octal_psram: dev id       : 0x02 (generation 3)
+I (333) octal_psram: density      : 0x03 (64 Mbit)
+I (335) octal_psram: good-die     : 0x01 (Pass)
+I (339) octal_psram: Latency      : 0x01 (Fixed)
+I (343) octal_psram: VCC          : 0x01 (3V)
+I (347) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (352) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (357) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (362) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (367) octal_psram: DriveStrength: 0x00 (1/1)
+I (371) MSPI Timing: Enter psram timing tuning
+I (376) esp_psram: Found 8MB PSRAM device
+I (379) esp_psram: Speed: 80MHz
+I (382) cpu_start: Multicore app
+I (798) esp_psram: SPI SRAM memory test OK
+I (806) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (807) cpu_start: Pro cpu start user code
+I (807) cpu_start: cpu freq: 240000000 Hz
+I (808) app_init: Application information:
+I (812) app_init: Project name:     emnist_esp32s3
+I (817) app_init: App version:      1
+I (820) app_init: Compile time:     Dec 21 2026 12:27:19
+I (825) app_init: ELF file SHA256:  950ea8f71...
+I (830) app_init: ESP-IDF:          v5.5.6-dirty
+I (834) efuse_init: Min chip rev:     v0.0
+I (838) efuse_init: Max chip rev:     v0.99 
+I (842) efuse_init: Chip rev:         v0.2
+I (846) heap_init: Initializing. RAM available for dynamic allocation:
+I (852) heap_init: At 3FCC3D08 len 00025A08 (150 KiB): RAM
+I (857) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (862) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (867) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (873) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (880) spi_flash: detected chip: boya
+I (883) spi_flash: flash io: dio
+I (886) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (892) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (899) main_task: Started on CPU0
+I (919) main_task: Calling app_main()
+I (919) APP: === EMNIST OCR - ESP32-S3 (TinyML) ===
+I (919) APP: [boot] free internal=196092 total=8582248
+I (939) pp: pp rom version: e7ae62f
+I (939) net80211: net80211 rom version: e7ae62f
+I (949) wifi:wifi driver task: 3fceeb38, prio:23, stack:6656, core=0
+I (949) wifi:wifi firmware version: c6dceae
+I (949) wifi:wifi certification version: v7.0
+I (949) wifi:config NVS flash: enabled
+I (949) wifi:config nano formatting: disabled
+I (959) wifi:Init data frame dynamic rx buffer num: 32
+I (959) wifi:Init static rx mgmt buffer num: 5
+I (969) wifi:Init management short buffer num: 32
+I (969) wifi:Init static tx buffer num: 16
+I (969) wifi:Init tx cache buffer num: 32
+I (979) wifi:Init static tx FG buffer num: 2
+I (979) wifi:Init static rx buffer size: 1600
+I (989) wifi:Init static rx buffer num: 10
+I (989) wifi:Init dynamic rx buffer num: 32
+I (989) wifi_init: rx ba win: 6
+I (999) wifi_init: accept mbox: 6
+I (999) wifi_init: tcpip mbox: 32
+I (999) wifi_init: udp mbox: 6
+I (1009) wifi_init: tcp mbox: 6
+I (1009) wifi_init: tcp tx win: 5760
+I (1009) wifi_init: tcp rx win: 5760
+I (1019) wifi_init: tcp mss: 1440
+I (1019) wifi_init: WiFi/LWIP prefer SPIRAM
+I (1019) wifi_init: WiFi IRAM OP enabled
+I (1029) wifi_init: WiFi RX IRAM OP enabled
+I (1029) wifi:Set ps type: 0, coexist: 0
+
+I (1029) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (1079) wifi:mode : sta (14:c1:9f:3b:5c:f8)
+I (1079) wifi:enable tsf
+I (1079) WIFI: Dang ket noi WiFi 'Shiori Coffee' ...
+I (1089) wifi:state: init -> auth (0xb0)
+I (1099) wifi:state: auth -> assoc (0x0)
+I (1099) wifi:state: assoc -> run (0x10)
+I (1099) wifi:connected with Shiori Coffee, aid = 36, channel 1, BW20, bssid = d8:33:2a:9e:a3:63
+I (1099) wifi:security: Open Auth, phy: bgn, rssi: -29, cipher(pairwise:0x0, group:0x0), pmf:0
+I (1109) wifi:pm start, type: 0
+
+I (1119) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (1119) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (1129) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (1139) wifi:<ba-add>idx:0 (ifx:0, d8:33:2a:9e:a3:63), tid:5, ssn:0, winSize:64
+I (1209) wifi:<ba-add>idx:1 (ifx:0, d8:33:2a:9e:a3:63), tid:0, ssn:2, winSize:64
+I (2199) WIFI: 
+=======================================================
+   MO TRANG WEB TREN MAY TINH/PHONE CUNG WIFI:
+   >>>  http://192.168.1.28  <<<
+=======================================================
+
+I (2199) esp_netif_handlers: sta ip: 192.168.1.28, mask: 255.255.255.0, gw: 192.168.1.1
+I (2209) APP: [wifi] free internal=126816 total=8447404
+I (2219) s3 ll_cam: DMA Channel=0
+I (2219) cam_hal: cam init ok
+I (2219) sccb-ng: pin_sda 4 pin_scl 5
+I (2219) sccb-ng: sccb_i2c_port=1
+I (2239) ov3640: Mismatch PID=0x3660
+I (2239) camera: Camera PID=0x3660 VER=0x00 MIDL=0x00 MIDH=0x00
+I (2239) camera: Detected OV3660 camera
+I (2239) camera: Detected camera at address=0x3c
+I (2539) cam_hal: PSRAM DMA mode disabled
+I (2539) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 64
+I (2539) cam_hal: Allocating 65536 Byte frame buffer in PSRAM
+I (2539) cam_hal: Allocating 65536 Byte frame buffer in PSRAM
+I (2549) cam_hal: Allocating 65536 Byte frame buffer in PSRAM
+I (2549) cam_hal: cam config ok
+I (2569) ov3660: Calculated VCO: 200000000 Hz, PLLCLK: 200000000 Hz, SYSCLK: 50000000 Hz, PCLK: 10000000 Hz
+I (2589) CAM: Camera OK (JPEG 640x480, 3 frame buffer)
+I (2599) CAM: Tuning: bri=1 con=1 sharp=2 denoise=0 ae=1
+I (2599) APP: [camera] free internal=103908 total=7293412
+cam_hal: NO-SOI - JPEG start marker missing
+cam_hal: NO-SOI - JPEG start marker missing
+I (2639) VISION: Buffer tien xu ly: SAT 875536 + 5x145920 byte + cache 25344 byte -> PSRAM OK
+I (2649) VISION: TFLite Micro OK (arena 96KB, input 28x28 int8, 47 classes)
+[GOLDEN_CONTRACT] in_scale=0.0039215689 in_zp=-128 out_scale=0.0039062500 out_zp=-128 arena_cfg=98304 arena_used=45436
+[GOLDEN_MCU] s=0 st=0 us=44098 q=-128,-128,-128,-128,-128,-128,-128,-128,-128,-108,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,107,-128,-128,-127,-128,-128
+[GOLDEN_MCU] s=1 st=0 us=45141 q=-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-127,-128,-128,-128,-128,-128,-128,-81,-128,-128,-128,-128,-128,61,-128,-128,-128,-128,-128,-128,-128,-127,-127,-128,-128,-128,-127,-128,-125,-128,-128,-128,-128,-117,-128,-128,-128
+[GOLDEN_MCU] s=2 st=0 us=44643 q=-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,127,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-127,-128,-128,-128,-128,-128,-128,-128,-128
+[GOLDEN_MCU] s=3 st=0 us=44951 q=-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,127,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128
+[GOLDEN_MCU] s=4 st=0 us=46835 q=-128,-128,-128,-128,-128,-128,-128,127,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128
+[GOLDEN_MCU] s=5 st=0 us=44790 q=-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-127,-128,127,-128,-128,-128,-128,-128,-128,-128,-128
+[GOLDEN_MCU] s=6 st=0 us=44933 q=-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,127,-128,-128,-128,-128,-128,-128,-128
+[GOLDEN_MCU] s=7 st=0 us=44965 q=-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,127,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128
+[GOLDEN_MCU] s=8 st=0 us=45060 q=-128,-12,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-47,-127,-128,-71,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128
+[GOLDEN_MCU] s=9 st=0 us=44004 q=-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,127,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128,-128
+I (3269) APP: [vision_init] free internal=103512 total=5645372
+I (3269) CAM: Camera sensor flip: hmirror=1 vflip=0
+I (3419) TFT: ID04=00 00 00 01 | IDD3=FF FF FF FF
+I (3589) TFT: ILI9341 OK (320x240, SPI2 40MHz, SCK=41 MOSI=40 CS=39 DC=42 BLK=21)
+I (3589) APP: [tft_init] free internal=96992 total=5638852
+I (3589) WEB: Web chinh: port 80
+I (3589) WEB: Stream camera: port 81 (~10 fps) - MO TRUC TIEP: http://<IP>:81/stream
+I (3599) APP: [web_server] free internal=76792 total=5617300
+I (3599) APP: [vision_task] free internal=66192 total=5606700
+I (3599) VISION: Dual-core TFT preview OK (Core 0 vẽ SPI, Core 1 chạy OCR)
+I (3609) APP: Da chay! Viet chu vao khung net dut tren trang web.
+[LAB6_HEAP] free_int=66460 largest_int=31744 min_int=61560 free_psram=5229236 largest_psram=5111808

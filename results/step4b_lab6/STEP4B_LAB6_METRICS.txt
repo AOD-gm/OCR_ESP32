@@ -1,0 +1,89 @@
+=== 1. SHA-256 MODEL & FIRMWARE ARTIFACTS (PROVENANCE) ===
+  char_S_int8.tflite       |   115768 B | sha256=beb002d2aee11723... (full: beb002d2aee11723f53ee26150f01dba58a65088255abccb1f8a503eb589d3a7)
+  char_M_ft_int8.tflite    |   213152 B | sha256=c63d4924b0d8a291... (full: c63d4924b0d8a291fdbc9b2b0c27851c0a00a7562cf9a1f5ad0022fde5ea2c63)
+  char_L_int8.tflite       |   222664 B | sha256=53387577125bcc47... (full: 53387577125bcc47cdd1aacb16d82edcd3e3cb93a90fa6dd2a48d3ab671ce5ef)
+  char_XL_int8.tflite      |   261944 B | sha256=a81c161055db550e... (full: a81c161055db550ec908a77f52afdd6cca789ee7a3147411ea7757d844a0c6ea)
+  emnist_esp32s3.bin       |  1225168 B | sha256=7c041142c927b5d4... (full: 7c041142c927b5d4d35481529c5e832095bf5545fa86e7451d285a13bf2e42c6)
+
+=== 2. MODEL CONTRACT CHI TIET (char_M_ft_int8.tflite) ===
+  Input : shape=[1, 28, 28, 1], dtype=int8, scale=0.0039215689, zp=-128
+  Output: shape=[1, 47], dtype=int8, scale=0.0039062500, zp=-128
+  Ops (6): CONV_2D, DELEGATE, FULLY_CONNECTED, MAX_POOL_2D, RESHAPE, SOFTMAX
+
+=== 3. GOLDEN METRICS: FP32 vs INT8 HOST (char_M_ft, EMNIST n=18,800) ===
+  MaxAbs=0.129475 | MAE=0.000375 | RMSE=0.003329
+  Top-1 Agreement (FP32 vs INT8): 98.58% (18533/18800, doi nhan 267 mau)
+  FP32 Acc=89.65% | INT8 Acc=89.57%
+
+=== 4. PHAN RA BO NHO FIRMWARE (idf.py size) ===
+Executing action: size
+Running ninja in directory D:\01_HocTap_NghienCuu\01_DaiHoc\DoAn_MonHoc\CE340\TinyML_Handwriting\OCR_ESP32-main\build
+Executing "ninja all"...
+[1/4] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\01_HocTap_NghienCuu\01_DaiHoc\DoAn_MonHoc\CE340\TinyML_Handwriting\OCR_ESP32-main\build\esp-idf\esptool_py && D:\02_CongCu_MoiTruong\Embedded\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/02_CongCu_MoiTruong/Embedded/Espressif/frameworks/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 partition --type app D:/01_HocTap_NghienCuu/01_DaiHoc/DoAn_MonHoc/CE340/TinyML_Handwriting/OCR_ESP32-main/build/partition_table/partition-table.bin D:/01_HocTap_NghienCuu/01_DaiHoc/DoAn_MonHoc/CE340/TinyML_Handwriting/OCR_ESP32-main/build/emnist_esp32s3.bin"
+
+emnist_esp32s3.bin binary size 0x12b1d0 bytes. Smallest app partition is 0x400000 bytes. 0x2d4e30 bytes (71%) free.
+
+
+[2/4] Performing build step for 'bootloader'
+
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\01_HocTap_NghienCuu\01_DaiHoc\DoAn_MonHoc\CE340\TinyML_Handwriting\OCR_ESP32-main\build\bootloader\esp-idf\esptool_py && D:\02_CongCu_MoiTruong\Embedded\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/02_CongCu_MoiTruong/Embedded/Espressif/frameworks/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 D:/01_HocTap_NghienCuu/01_DaiHoc/DoAn_MonHoc/CE340/TinyML_Handwriting/OCR_ESP32-main/build/bootloader/bootloader.bin"
+
+
+Bootloader binary size 0x4b80 bytes. 0x3480 bytes (41%) free.
+
+
+
+[3/4] No install step for 'bootloader'
+
+[4/4] Completed 'bootloader'
+
+Running ninja in directory D:\01_HocTap_NghienCuu\01_DaiHoc\DoAn_MonHoc\CE340\TinyML_Handwriting\OCR_ESP32-main\build
+Executing "ninja size"...
+[0/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\01_HocTap_NghienCuu\01_DaiHoc\DoAn_MonHoc\CE340\TinyML_Handwriting\OCR_ESP32-main\build && D:\02_CongCu_MoiTruong\Embedded\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_SIZE_TOOL=D:/02_CongCu_MoiTruong/Embedded/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;-m;esp_idf_size -D MAP_FILE=D:/01_HocTap_NghienCuu/01_DaiHoc/DoAn_MonHoc/CE340/TinyML_Handwriting/OCR_ESP32-main/build/emnist_esp32s3.map -D OUTPUT_JSON= -P D:/02_CongCu_MoiTruong/Embedded/Espressif/frameworks/esp-idf-v5.5.6/tools/cmake/run_size_tool.cmake"
+
+                            Memory Type Usage Summary                             
+
++--------------------------------------------------------------------------------+
+
+| Memory Type/Section | Used [bytes] | Used [%] | Remain [bytes] | Total [bytes] |
+
+|---------------------+--------------+----------+----------------+---------------|
+
+| Flash Code          |       749684 |          |                |               |
+
+|    .text            |       749684 |          |                |               |
+
+| Flash Data          |       349288 |          |                |               |
+
+|    .rodata          |       349032 |          |                |               |
+
+|    .appdesc         |          256 |          |                |               |
+
+| DIRAM               |       244923 |    71.67 |          96837 |        341760 |
+
+|    .bss             |       135256 |    39.58 |                |               |
+
+|    .text            |        81599 |    23.88 |                |               |
+
+|    .data            |        28068 |     8.21 |                |               |
+
+| IRAM                |        16384 |    100.0 |              0 |         16384 |
+
+|    .text            |        15356 |    93.73 |                |               |
+
+|    .vectors         |         1028 |     6.27 |                |               |
+
+| RTC SLOW            |           32 |     0.39 |           8160 |          8192 |
+
+|    .force_slow      |           32 |     0.39 |                |               |
+
+| RTC FAST            |           24 |     0.29 |           8168 |          8192 |
+
+|    .rtc_reserved    |           24 |     0.29 |                |               |
+
++--------------------------------------------------------------------------------+
+
+Total image size: 1225055 bytes (.bin may be padded larger)
+
+Note: The reported total sizes may be smaller than those in the technical reference manual due to reserved memory and application configuration. The total flash size available for the application is not included by default, as it cannot be reliably determined due to the presence of other data like the bootloader, partition table, and application partition size.
+

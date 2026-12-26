@@ -1,0 +1,12 @@
+source,model,params,macs,int8_kb,float_acc_pct,int8_acc_pct,drop_pp,robust_acc_pct,note
+Baseline cũ (P0),emnist_balanced_old,108271,1119424,111.4,88.4,88.3,0.11,,Hướng raw (xoay 90°)
+TanDat (Kaggle),B0_baseline,108271,1119424,114.7,87.1,87.18,-0.07,81.46% (grid),"BN=False, drop=0.0, aug=none"
+TanDat (Kaggle),A1_reshape,108271,1119424,114.7,87.13,87.22,-0.09,81.27% (grid),"BN=False, drop=0.0, aug=none"
+TanDat (Kaggle),A2_bn_drop,108607,1119424,114.8,88.59,88.6,-0.01,83.22% (grid),"BN=True, drop=0.25, aug=none"
+TanDat (Kaggle),A3_gap_tiny,10303,1021120,18.1,83.6,83.64,-0.04,75.04% (grid),"BN=True, drop=0.1, aug=none"
+TanDat (Kaggle),A5_aug_grid,108607,1119424,114.8,87.04,86.97,0.07,87.04% (grid),"BN=True, drop=0.25, aug=paper_grid"
+Colab A100 (mới),char_S,103551,1998976,113.1,89.51,89.41,0.1,87.97% (cam-synth),"Chữ đứng, chuẩn hoá 22px khớp firmware"
+Colab A100 (mới),char_M,198695,4379360,208.2,89.73,89.55,0.18,88.37% (cam-synth),"Chữ đứng, chuẩn hoá 22px khớp firmware"
+Colab A100 (mới),char_L,208591,7566240,217.4,89.66,89.54,0.12,88.10% (cam-synth),"Chữ đứng, chuẩn hoá 22px khớp firmware"
+Colab A100 (mới),char_XL,246991,7604608,255.8,,90.07,,88.62% (cam-synth),"Chữ đứng, chuẩn hoá 22px khớp firmware (vượt 250KB +5.8KB)"
+Colab L4 (Fine-tune),char_M_ft,198695,4379360,208.2,89.64,89.78,-0.14,80.85% INT8 / 87.23% FP32 (cam-thật holdout),Fine-tune 235 ảnh OV3660 + 20k EMNIST ★ ĐANG NẠP (v15)

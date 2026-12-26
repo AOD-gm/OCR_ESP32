@@ -1,0 +1,22 @@
+TF 2.22.0 | Keras ? | numpy 2.4.6 | cv2 4.10.0 | Python 3.13.18 | GPU [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+[A] Chuan hoa + augmentation (S=22, 4 ban sao, 12 worker)...
+[A] Xong du lieu: train 507600 | val 11280 | test 18800 [49s]
+
+[A] ===== Train char_S =====
+  params=103551  MACs=2.00M
+  Float32 test: chuan_hoa=89.51%  kieu_camera=88.06%  goc=87.80%
+  INT8  test: chuan_hoa=89.41%  kieu_camera=87.97%  size=115768 B  in_q=(0.003921568859368563, -128) out_q=(0.00390625, -128)
+
+[A] ===== Train char_M =====
+  params=198695  MACs=4.38M
+  Float32 test: chuan_hoa=89.73%  kieu_camera=88.54%  goc=88.06%
+  INT8  test: chuan_hoa=89.55%  kieu_camera=88.37%  size=213152 B  in_q=(0.003921568859368563, -128) out_q=(0.00390625, -128)
+
+[A] ===== Train char_L =====
+  params=208591  MACs=7.57M
+  Float32 test: chuan_hoa=89.66%  kieu_camera=88.40%  goc=87.83%
+  INT8  test: chuan_hoa=89.54%  kieu_camera=88.10%  size=222664 B  in_q=(0.003921568859368563, -128) out_q=(0.00390625, -128)
+
+[B] Sinh dong chu tong hop: train 100000, val 4000, test 4000...
+[B] Xong [53s]
+[B] line_ctc params=158561 MACs=31.9M

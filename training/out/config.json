@@ -1,0 +1,36 @@
+{
+  "npz": "/content/ce340/emnist_balanced.npz",
+  "out": "/content/drive/MyDrive/CE340/out",
+  "seed": 340,
+  "part": "all",
+  "variants": [
+    "S",
+    "M",
+    "L"
+  ],
+  "char_size": 22,
+  "aug_copies": 4,
+  "epochs_char": 30,
+  "epochs_ctc": 40,
+  "batch": 256,
+  "batch_ctc": 128,
+  "lr": 0.002,
+  "lr_ctc": 0.0015,
+  "lines_train": 100000,
+  "lines_val": 4000,
+  "lines_test": 4000,
+  "lines_eval_int8": 2000,
+  "workers": 12,
+  "quick": false,
+  "tf": "2.22.0",
+  "keras": "?",
+  "numpy": "2.4.6",
+  "cv2": "4.10.0",
+  "python": "3.13.18",
+  "gpu": [
+    "/physical_device:GPU:0"
+  ],
+  "orientation": "upright (= raw_npz.T)",
+  "input_int8": "u8 - 128",
+  "classes": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabdefghnqrt"
+}

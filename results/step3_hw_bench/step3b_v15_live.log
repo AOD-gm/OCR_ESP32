@@ -1,0 +1,744 @@
+[   0.0s] ESP-ROM:esp32s3-20210327
+[   0.0s] Build:Mar 27 2021
+[   0.0s] rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+[   0.0s] SPIWP:0xee
+[   0.0s] mode:DIO, clock div:1
+[   0.0s] load:0x3fce2820,len:0x10d0
+[   0.0s] load:0x403c8700,len:0xc88
+[   0.0s] load:0x403cb700,len:0x2dcc
+[   0.0s] entry 0x403c8900
+[   0.0s] I (24) boot: ESP-IDF v5.5.6-dirty 2nd stage bootloader
+[   0.0s] I (25) boot: compile time Dec 21 2026 12:24:24
+[   0.0s] I (25) boot: chip revision: v0.2
+[   0.0s] I (25) boot.esp32s3: Boot SPI Speed : 80MHz
+[   0.0s] I (29) boot.esp32s3: SPI Mode       : DIO
+[   0.0s] I (33) boot.esp32s3: SPI Flash Size : 16MB
+[   0.0s] I (37) boot: Partition Table:
+[   0.1s] I (39) boot: ## Label            Usage          Type ST Offset   Length
+[   0.1s] I (46) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+[   0.1s] I (52) boot:  1 otadata          OTA data         01 00 0000f000 00002000
+[   0.1s] I (59) boot:  2 app0             OTA app          00 10 00020000 00400000
+[   0.1s] I (65) boot:  3 app1             OTA app          00 11 00420000 00400000
+[   0.1s] I (72) boot:  4 storage          Unknown data     01 82 00820000 00600000
+[   0.1s] I (79) esp_image: segment 0: paddr=00020020 vaddr=3c0c0020 size=55468h (349288) map
+[   0.2s] I (148) esp_image: segment 1: paddr=00075490 vaddr=3fc9bf00 size=06da4h ( 28068) load
+[   0.2s] I (154) esp_image: segment 2: paddr=0007c23c vaddr=40374000 size=03ddch ( 15836) load
+[   0.2s] I (158) esp_image: segment 3: paddr=00080020 vaddr=42000020 size=b7074h (749684) map
+[   0.3s] I (294) esp_image: segment 4: paddr=0013709c vaddr=40377ddc size=140e4h ( 82148) load
+[   0.3s] I (313) esp_image: segment 5: paddr=0014b188 vaddr=50000000 size=00020h (    32) load
+[   0.3s] I (323) boot: Loaded app from partition at offset 0x20000
+[   0.3s] I (329) octal_psram: vendor id    : 0x0d (AP)
+[   0.3s] I (329) octal_psram: dev id       : 0x02 (generation 3)
+[   0.3s] I (329) octal_psram: density      : 0x03 (64 Mbit)
+[   0.3s] I (331) octal_psram: good-die     : 0x01 (Pass)
+[   0.3s] I (336) octal_psram: Latency      : 0x01 (Fixed)
+[   0.3s] I (340) octal_psram: VCC          : 0x01 (3V)
+[   0.4s] I (344) octal_psram: SRF          : 0x01 (Fast Refresh)
+[   0.4s] I (349) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+[   0.4s] I (354) octal_psram: BurstLen     : 0x01 (32 Byte)
+[   0.4s] I (358) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+[   0.4s] I (364) octal_psram: DriveStrength: 0x00 (1/1)
+[   0.4s] I (368) MSPI Timing: Enter psram timing tuning
+[   0.4s] I (373) esp_psram: Found 8MB PSRAM device
+[   0.4s] I (376) esp_psram: Speed: 80MHz
+[   0.4s] I (379) cpu_start: Multicore app
+[   0.8s] I (795) esp_psram: SPI SRAM memory test OK
+[   0.8s] I (803) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+[   0.8s] I (804) cpu_start: Pro cpu start user code
+[   0.8s] I (804) cpu_start: cpu freq: 240000000 Hz
+[   0.8s] I (805) app_init: Application information:
+[   0.8s] I (809) app_init: Project name:     emnist_esp32s3
+[   0.8s] I (814) app_init: App version:      1
+[   0.8s] I (817) app_init: Compile time:     Dec 21 2026 12:27:19
+[   0.8s] I (822) app_init: ELF file SHA256:  8e6e6261c...
+[   0.8s] I (826) app_init: ESP-IDF:          v5.5.6-dirty
+[   0.8s] I (831) efuse_init: Min chip rev:     v0.0
+[   0.8s] I (834) efuse_init: Max chip rev:     v0.99 
+[   0.9s] I (838) efuse_init: Chip rev:         v0.2
+[   0.9s] I (842) heap_init: Initializing. RAM available for dynamic allocation:
+[   0.9s] I (849) heap_init: At 3FCC3D08 len 00025A08 (150 KiB): RAM
+[   0.9s] I (854) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+[   0.9s] I (859) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+[   0.9s] I (864) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+[   0.9s] I (869) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+[   0.9s] I (877) spi_flash: detected chip: boya
+[   0.9s] I (879) spi_flash: flash io: dio
+[   0.9s] I (883) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+[   0.9s] I (889) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+[   0.9s] I (895) main_task: Started on CPU0
+[   0.9s] I (915) main_task: Calling app_main()
+[   0.9s] I (915) APP: === EMNIST OCR - ESP32-S3 (TinyML) ===
+[   0.9s] I (915) APP: [boot] free internal=196092 total=8582248
+[   0.9s] I (935) pp: pp rom version: e7ae62f
+[   0.9s] I (935) net80211: net80211 rom version: e7ae62f
+[   0.9s] I (945) wifi:wifi driver task: 3fceeb38, prio:23, stack:6656, core=0
+[   1.0s] I (945) wifi:wifi firmware version: c6dceae
+[   1.0s] I (945) wifi:wifi certification version: v7.0
+[   1.0s] I (945) wifi:config NVS flash: enabled
+[   1.0s] I (945) wifi:config nano formatting: disabled
+[   1.0s] I (955) wifi:Init data frame dynamic rx buffer num: 32
+[   1.0s] I (955) wifi:Init static rx mgmt buffer num: 5
+[   1.0s] I (965) wifi:Init management short buffer num: 32
+[   1.0s] I (965) wifi:Init static tx buffer num: 16
+[   1.0s] I (965) wifi:Init tx cache buffer num: 32
+[   1.0s] I (975) wifi:Init static tx FG buffer num: 2
+[   1.0s] I (975) wifi:Init static rx buffer size: 1600
+[   1.0s] I (985) wifi:Init static rx buffer num: 10
+[   1.0s] I (985) wifi:Init dynamic rx buffer num: 32
+[   1.0s] I (985) wifi_init: rx ba win: 6
+[   1.0s] I (995) wifi_init: accept mbox: 6
+[   1.0s] I (995) wifi_init: tcpip mbox: 32
+[   1.0s] I (995) wifi_init: udp mbox: 6
+[   1.0s] I (1005) wifi_init: tcp mbox: 6
+[   1.0s] I (1005) wifi_init: tcp tx win: 5760
+[   1.0s] I (1005) wifi_init: tcp rx win: 5760
+[   1.0s] I (1005) wifi_init: tcp mss: 1440
+[   1.0s] I (1015) wifi_init: WiFi/LWIP prefer SPIRAM
+[   1.0s] I (1015) wifi_init: WiFi IRAM OP enabled
+[   1.0s] I (1025) wifi_init: WiFi RX IRAM OP enabled
+[   1.0s] I (1025) wifi:Set ps type: 0, coexist: 0
+[   1.0s] 
+[   1.0s] I (1025) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+[   1.1s] I (1075) wifi:mode : sta (14:c1:9f:3b:5c:f8)
+[   1.1s] I (1075) wifi:enable tsf
+[   1.1s] I (1085) WIFI: Dang ket noi WiFi 'Shiori Coffee' ...
+[   6.1s] W (6085) WIFI: Khong ket noi duoc WiFi 'Shiori Coffee' trong 5000ms.
+[   6.1s] W (6085) WIFI: => Chuyen sang Hotspot du phong!
+[   6.1s] I (6085) wifi:flush txq
+[   6.1s] I (6085) wifi:stop sw txq
+[   6.1s] I (6085) wifi:lmac stop hw txq
+[   6.1s] I (6135) wifi:mode : softAP (14:c1:9f:3b:5c:f9)
+[   6.1s] I (6135) wifi:Total power save buffer number: 8
+[   6.1s] I (6135) wifi:Init max length of beacon: 752/752
+[   6.1s] I (6135) wifi:Init max length of beacon: 752/752
+[   6.2s] W (6145) WIFI: >> Ket noi Hotspot 'EMNIST-CAM' mat khau '12345678'
+[   6.2s] I (6145) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1
+[   6.2s] W (6155) WIFI: >> Sau do mo trang:  http://192.168.4.1
+[   6.2s] I (6155) APP: [wifi] free internal=122116 total=8442816
+[   6.2s] I (6165) s3 ll_cam: DMA Channel=0
+[   6.2s] I (6165) cam_hal: cam init ok
+[   6.2s] I (6175) sccb-ng: pin_sda 4 pin_scl 5
+[   6.2s] I (6175) sccb-ng: sccb_i2c_port=1
+[   6.2s] I (6185) ov3640: Mismatch PID=0x3660
+[   6.2s] I (6185) camera: Camera PID=0x3660 VER=0x00 MIDL=0x00 MIDH=0x00
+[   6.2s] I (6185) camera: Detected OV3660 camera
+[   6.2s] I (6185) camera: Detected camera at address=0x3c
+[   6.5s] I (6495) cam_hal: PSRAM DMA mode disabled
+[   6.5s] I (6495) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 64
+[   6.5s] I (6495) cam_hal: Allocating 65536 Byte frame buffer in PSRAM
+[   6.5s] I (6495) cam_hal: Allocating 65536 Byte frame buffer in PSRAM
+[   6.5s] I (6505) cam_hal: Allocating 65536 Byte frame buffer in PSRAM
+[   6.5s] I (6505) cam_hal: cam config ok
+[   6.5s] I (6525) ov3660: Calculated VCO: 200000000 Hz, PLLCLK: 200000000 Hz, SYSCLK: 50000000 Hz, PCLK: 10000000 Hz
+[   6.6s] I (6545) CAM: Camera OK (JPEG 640x480, 3 frame buffer)
+[   6.6s] I (6555) CAM: Tuning: bri=1 con=1 sharp=2 denoise=0 ae=1
+[   6.6s] I (6555) APP: [camera] free internal=98868 total=7288468
+[   6.6s] I (6605) VISION: Buffer tien xu ly: SAT 875536 + 5x145920 byte + cache 25344 byte -> PSRAM OK
+[   6.6s] I (6605) VISION: TFLite Micro OK (arena 96KB, input 28x28 int8, 47 classes)
+[   6.6s] I (6605) APP: [vision_init] free internal=99032 total=5640988
+[   6.6s] I (6615) CAM: Camera sensor flip: hmirror=1 vflip=0
+[   6.8s] I (6765) TFT: ID04=00 00 00 01 | IDD3=FF FF FF FF
+[   6.9s] I (6935) TFT: ILI9341 OK (320x240, SPI2 40MHz, SCK=41 MOSI=40 CS=39 DC=42 BLK=21)
+[   7.0s] I (6935) APP: [tft_init] free internal=92512 total=5634468
+[   7.0s] I (6935) WEB: Web chinh: port 80
+[   7.0s] I (6935) WEB: Stream camera: port 81 (~10 fps) - MO TRUC TIEP: http://<IP>:81/stream
+[   7.0s] I (6945) APP: [web_server] free internal=72312 total=5612916
+[   7.0s] I (6945) APP: [vision_task] free internal=61712 total=5602316
+[   7.0s] I (6945) VISION: Dual-core TFT preview OK (Core 0 vẽ SPI, Core 1 chạy OCR)
+[   7.0s] I (6955) APP: Da chay! Viet chu vao khung net dut tren trang web.
+[   7.3s] [LINE] ink=0 n=0
+[   7.5s] cam_hal: FB-OVF
+[   7.5s] cam_hal: FB-OVF
+[   7.7s] [LINE] ink=0 n=0
+[   8.1s] [LINE] ink=0 n=0
+[   8.4s] [LINE] ink=0 n=0
+[   8.8s] [LINE] ink=0 n=0
+[   9.1s] [LINE] ink=0 n=0
+[   9.5s] [LINE] ink=0 n=0
+[   9.9s] [LINE] ink=0 n=0
+[  10.3s] [LINE] ink=2049 grp=1 n=1 "I" th=50
+[  10.7s] [LINE] ink=7405 grp=1 n=1 "E" th=50
+[  10.8s] === DAY: "E"  (1 chu, conf TB 99.6%, infer 44ms, tot 446ms) ===
+[  11.2s] [LINE] ink=2388 grp=1 n=1 "F" th=50
+[  11.2s] === DAY: "F"  (1 chu, conf TB 85.2%, infer 44ms, tot 435ms) ===
+[  11.7s] [LINE] ink=5413 grp=1 n=1 "E" th=50
+[  11.7s] === DAY: "E"  (1 chu, conf TB 99.6%, infer 44ms, tot 442ms) ===
+[  15.4s] [LINE] ink=1364 n=0
+[  15.7s] [LINE] ink=0 n=0
+[  16.1s] [LINE] ink=0 n=0
+[  16.3s] cam_hal: FB-OVF
+[  16.4s] cam_hal: FB-OVF
+[  16.4s] [LINE] ink=29 n=0
+[  16.8s] [LINE] ink=12 n=0
+[  17.2s] [LINE] ink=0 n=0
+[  17.5s] [LINE] ink=0 n=0
+[  17.9s] [LINE] ink=0 n=0
+[  18.3s] [LINE] ink=0 n=0
+[  18.6s] [LINE] ink=0 n=0
+[  19.2s] [LINE] ink=1928 grp=4 n=4 "IIat" th=50
+[  19.8s] [LINE] ink=19890 grp=4 n=4 "F340" th=50
+[  19.8s] === DAY: "F 340"  (4 chu, conf TB 90.0%, infer 176ms, tot 606ms) ===
+[  20.5s] [LINE] ink=12298 grp=5 n=5 "rC24O" th=50
+[  20.5s] === DAY: "rC 24O"  (5 chu, conf TB 82.3%, infer 220ms, tot 634ms) ===
+[  21.2s] [LINE] ink=7009 grp=6 n=6 "CF2I10" th=50
+[  21.8s] [LINE] ink=17236 grp=5 n=5 "CE340" th=50
+[  21.8s] === DAY: "CE340"  (5 chu, conf TB 93.0%, infer 221ms, tot 645ms) ===
+[  26.4s] [LINE] ink=0 n=0
+[  26.8s] [LINE] ink=0 n=0
+[  27.2s] [LINE] ink=0 n=0
+[  27.5s] [LINE] ink=0 n=0
+[  27.9s] [LINE] ink=0 n=0
+[  28.3s] [LINE] ink=0 n=0
+[  28.6s] [LINE] ink=0 n=0
+[  29.0s] [LINE] ink=0 n=0
+[  29.5s] [LINE] ink=393 grp=3 n=3 "YfX" th=50
+[  30.3s] [LINE] ink=5788 grp=8 n=8 "LLOW0RLD" th=50
+[  30.3s] === DAY: "LLO W0RLD"  (8 chu, conf TB 86.1%, infer 352ms, tot 755ms) ===
+[  31.2s] [LINE] ink=7755 grp=10 n=10 "HELL0W0RLD" th=50
+[  31.2s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 87.1%, infer 441ms, tot 848ms) ===
+[  36.6s] [LINE] ink=632 grp=4 n=4 "5LIL" th=50
+[  36.9s] [LINE] ink=0 n=0
+[  37.3s] [LINE] ink=0 n=0
+[  37.7s] [LINE] ink=0 n=0
+[  38.0s] [LINE] ink=0 n=0
+[  38.4s] [LINE] ink=0 n=0
+[  38.8s] [LINE] ink=0 n=0
+[  39.2s] [LINE] ink=1579 grp=1 n=1 "L" th=50
+[  39.6s] [LINE] ink=0 n=0
+[  39.9s] [LINE] ink=0 n=0
+[  40.3s] [LINE] ink=0 n=0
+[  40.6s] [LINE] ink=0 n=0
+[  41.0s] [LINE] ink=0 n=0
+[  41.4s] [LINE] ink=0 n=0
+[  42.4s] [LINE] ink=1383 grp=14 n=14 "1J11IIKI11IJf1" th=50
+[  43.5s] [LINE] ink=8489 grp=16 n=16 "SINHVIENUITVNUKM" th=50
+[  43.5s] === DAY: "SINH VIENUIT VNUKM"  (16 chu, conf TB 92.0%, infer 704ms, tot 1115ms) ===
+[  44.7s] [LINE] ink=7620 grp=16 n=16 "SINHVIENUITVNUMM" th=50
+[  44.7s] === DAY: "SINH VIENUITVNUMM"  (16 chu, conf TB 96.0%, infer 705ms, tot 1116ms) ===
+[  46.5s] [LINE] ink=8705 grp=16 n=16 "SINHV1ENUITVNUMM" th=50
+[  47.5s] === DAY: "SINH V1ENUIT VNUMM"  (16 chu, conf TB 95.6%, infer 616ms, tot 1027ms) ===
+[  48.5s] [LINE] ink=7943 grp=16 n=16 "SINHVIENUITVNUHM" th=50
+[  49.4s] === DAY: "SINH VIENUIT VNUHM"  (16 chu, conf TB 96.4%, infer 440ms, tot 851ms) ===
+[  50.4s] === DAY: "SINH VIENUITVNUHM"  (16 chu, conf TB 98.2%, infer 573ms, tot 984ms) ===
+[  51.3s] [LINE] ink=8528 grp=16 n=16 "SINHVIENUITVNUMM" th=50
+[  52.4s] === DAY: "SINH VIENUITVNUMM"  (16 chu, conf TB 90.5%, infer 660ms, tot 1072ms) ===
+[  53.4s] [LINE] ink=8179 grp=16 n=16 "JINHV1ENUITVNUMM" th=50
+[  53.4s] === DAY: "SINH VIENUIT VNUMM"  (16 chu, conf TB 95.3%, infer 529ms, tot 939ms) ===
+[  54.3s] [LINE] ink=7898 grp=16 n=16 "5INHV1ENUITVNUHM" th=50
+[  55.4s] [LINE] ink=8092 grp=16 n=16 "SINHV1ENUITVNUHM" th=50
+[  55.4s] === DAY: "SINH V1ENUITVNUHM"  (16 chu, conf TB 92.7%, infer 617ms, tot 1028ms) ===
+[  56.5s] [LINE] ink=7728 grp=16 n=16 "SINHVIENUITVNUMM" th=50
+[  56.5s] === DAY: "SINH V1ENUIT VNUHM"  (16 chu, conf TB 98.0%, infer 705ms, tot 1116ms) ===
+[  57.6s] === DAY: "SINH VIENUIT VNUMM"  (16 chu, conf TB 94.0%, infer 660ms, tot 1072ms) ===
+[  59.4s] === DAY: "SINH VIENUITVNUMM"  (16 chu, conf TB 94.2%, infer 309ms, tot 718ms) ===
+[  60.3s] [LINE] ink=7998 grp=16 n=16 "SINHVIENUITVNUHM" th=50
+[  60.6s] [LINE] ink=22 n=0
+[  61.0s] [LINE] ink=0 n=0
+[  61.4s] [LINE] ink=0 n=0
+[  61.7s] [LINE] ink=0 n=0
+[  62.1s] [LINE] ink=0 n=0
+[  62.5s] [LINE] ink=0 n=0
+[  62.8s] [LINE] ink=0 n=0
+[  63.2s] [LINE] ink=0 n=0
+[  63.5s] [LINE] ink=107 n=0
+[  64.3s] [LINE] ink=14569 grp=7 n=7 "LBWORLD" th=50
+[  65.1s] [LINE] ink=15004 grp=9 n=9 "ELL0W0RLD" th=50
+[  65.1s] === DAY: "ELL0 W0RLD"  (9 chu, conf TB 89.6%, infer 396ms, tot 817ms) ===
+[  66.0s] [LINE] ink=11918 grp=10 n=10 "YELL0W0RLD" th=50
+[  66.0s] === DAY: "YELL0 W0RLD"  (10 chu, conf TB 88.0%, infer 440ms, tot 857ms) ===
+[  67.1s] [LINE] ink=3753 grp=15 n=15 "11111rIAIf1bIII" th=50
+[  67.9s] [LINE] ink=12313 grp=10 n=10 "HELLOW0RLD" th=50
+[  68.0s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 89.3%, infer 440ms, tot 856ms) ===
+[  68.8s] [LINE] ink=13659 grp=10 n=10 "HELL0W0RLD" th=50
+[  68.9s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.3%, infer 441ms, tot 860ms) ===
+[  74.4s] [LINE] ink=9163 grp=10 n=10 "HELL0W0RLD" th=50
+[  94.0s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=245.6/245.8/246.7ms pre=157.0/156.8/166.9ms inf=277.4/264.9/660.8ms tot=689.2/674.1/1085.8ms (mean/p50/p95)
+[  94.0s] [MEM] up=93s free_int=61528 min_int=57080 free_psram=5229332
+[  94.8s] [LINE] ink=10683 grp=10 n=10 "HELLOW0RLD" th=50
+[  95.7s] [LINE] ink=8292 grp=10 n=10 "HELL0W0RLD" th=50
+[ 102.5s] [LINE] ink=8065 grp=10 n=10 "HELL0W0RLD" th=50
+[ 106.9s] cam_hal: FB-OVF
+[ 116.6s] cam_hal: FB-OVF
+[ 117.3s] [LINE] ink=10939 grp=10 n=10 "HELLOW0RLD" th=50
+[ 118.2s] [LINE] ink=8267 grp=10 n=10 "HELL0W0RLD" th=50
+[ 119.8s] [LINE] ink=9453 grp=10 n=10 "HELLOW0RLO" th=50
+[ 120.6s] [LINE] ink=8532 grp=9 n=9 "HELLOW0RW" th=50
+[ 121.4s] [LINE] ink=5714 grp=10 n=10 "HELL0W0RLD" th=50
+[ 132.3s] [LINE] ink=8391 grp=10 n=10 "tELL0W0RLD" th=50
+[ 133.0s] === DAY: "tELL0 W0RLD"  (10 chu, conf TB 88.6%, infer 220ms, tot 629ms) ===
+[ 135.6s] [LINE] ink=8667 grp=10 n=10 "HELL0W0RLD" th=50
+[ 136.3s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 91.5%, infer 265ms, tot 675ms) ===
+[ 137.9s] [LINE] ink=9113 grp=10 n=10 "HELL0W0RLD" th=50
+[ 154.0s] [LINE] ink=7281 grp=10 n=10 "HELLOW0RLD" th=50
+[ 154.7s] [LINE] ink=7601 grp=10 n=10 "HELL0W0RLD" th=50
+[ 166.6s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=246.0/246.0/246.4ms pre=155.7/155.9/159.4ms inf=308.4/308.8/441.2ms tot=716.5/716.7/851.3ms (mean/p50/p95)
+[ 166.6s] [MEM] up=165s free_int=61528 min_int=57080 free_psram=5229344
+[ 167.8s] [LINE] ink=6458 grp=10 n=10 "HELL0W0RLD" th=50
+[ 169.8s] cam_hal: FB-OVF
+[ 169.9s] cam_hal: FB-OVF
+[ 170.3s] [LINE] ink=3481 grp=13 n=13 "1I1I1nAIIIVIb" th=50
+[ 171.1s] [LINE] ink=6581 grp=10 n=10 "HELL0W0RLD" th=50
+[ 176.5s] [LINE] ink=6852 grp=10 n=10 "HELL0WDRLD" th=50
+[ 177.3s] [LINE] ink=6412 grp=10 n=10 "HELL0W0RLD" th=50
+[ 196.5s] [LINE] ink=4310 grp=10 n=10 "HELI0WJRLD" th=50
+[ 197.3s] [LINE] ink=8659 grp=10 n=10 "HELL0W0RLD" th=50
+[ 200.1s] [LINE] ink=7944 grp=10 n=10 "HELL0W0RLD" th=50
+[ 220.2s] [LINE] ink=11339 grp=10 n=10 "HELLOW0RLI" th=50
+[ 221.0s] [LINE] ink=8167 grp=10 n=10 "HELL0W0RLL" th=50
+[ 221.8s] [LINE] ink=7223 grp=10 n=10 "HELL0WORLD" th=50
+[ 221.9s] === DAY: "HELL0 WORLD"  (10 chu, conf TB 87.7%, infer 397ms, tot 803ms) ===
+[ 222.5s] [LINE] ink=6694 grp=10 n=10 "HELL0W0RLD" th=50
+[ 222.6s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.1%, infer 264ms, tot 670ms) ===
+[ 226.2s] [LINE] ink=9493 grp=9 n=9 "HELLOWORI" th=50
+[ 227.0s] [LINE] ink=4244 grp=10 n=10 "4ELIONSRZD" th=50
+[ 227.0s] === DAY: "4ELIO NSRZD"  (10 chu, conf TB 69.5%, infer 441ms, tot 841ms) ===
+[ 227.9s] [LINE] ink=7156 grp=10 n=10 "HELL0W0RLD" th=50
+[ 227.9s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.4%, infer 440ms, tot 847ms) ===
+[ 228.8s] [LINE] ink=6155 grp=10 n=10 "HELL0WDRLD" th=50
+[ 228.8s] === DAY: "HELL0 WDRLD"  (10 chu, conf TB 87.0%, infer 440ms, tot 846ms) ===
+[ 229.6s] [LINE] ink=5891 grp=10 n=10 "LDHELL0WOR" th=50
+[ 229.7s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 86.6%, infer 441ms, tot 846ms) ===
+[ 230.4s] [LINE] ink=4310 grp=9 n=9 "JLLOW0RLD" th=50
+[ 231.3s] [LINE] ink=6983 grp=10 n=10 "HELLOW0RLD" th=50
+[ 231.3s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 87.9%, infer 440ms, tot 846ms) ===
+[ 232.0s] [LINE] ink=1605 grp=7 n=7 "fICVUFI" th=50
+[ 232.9s] [LINE] ink=5781 grp=9 n=9 "LDILLOW0R" th=50
+[ 232.9s] === DAY: "LD
+[ 232.9s] ILLO W0R"  (9 chu, conf TB 89.1%, infer 395ms, tot 799ms) ===
+[ 233.7s] [LINE] ink=6328 grp=10 n=10 "HELL0W0RLD" th=50
+[ 233.7s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.3%, infer 440ms, tot 845ms) ===
+[ 235.3s] [LINE] ink=6515 grp=10 n=10 "HELL0WORLD" th=50
+[ 236.1s] [LINE] ink=6188 grp=10 n=10 "HELL0W0RLD" th=50
+[ 237.4s] cam_hal: FB-OVF
+[ 237.4s] cam_hal: FB-OVF
+[ 237.6s] cam_hal: FB-OVF
+[ 237.8s] cam_hal: FB-OVF
+[ 238.6s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=246.3/246.3/246.8ms pre=153.9/153.5/156.2ms inf=302.1/308.6/441.1ms tot=709.4/713.8/859.9ms (mean/p50/p95)
+[ 238.6s] [MEM] up=237s free_int=61528 min_int=57080 free_psram=5229344
+[ 239.4s] [LINE] ink=7113 grp=9 n=9 "ELL0W0RLD" th=50
+[ 240.2s] [LINE] ink=9655 grp=8 n=8 "EUOWORLD" th=50
+[ 240.2s] === DAY: "EUO WORLD"  (8 chu, conf TB 80.6%, infer 352ms, tot 763ms) ===
+[ 241.0s] [LINE] ink=7489 grp=10 n=10 "HELL0W0RLD" th=50
+[ 241.1s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 85.7%, infer 440ms, tot 847ms) ===
+[ 243.3s] [LINE] ink=7021 grp=10 n=10 "HELL0W0RLC" th=50
+[ 244.1s] [LINE] ink=6411 grp=10 n=10 "HELL0W0RLD" th=50
+[ 244.9s] [LINE] ink=6795 grp=9 n=9 "HELLOW0RL" th=50
+[ 245.7s] [LINE] ink=7141 grp=9 n=9 "HELLOW0R4" th=50
+[ 245.7s] === DAY: "HELLO W0R4"  (9 chu, conf TB 85.7%, infer 396ms, tot 802ms) ===
+[ 246.6s] [LINE] ink=10083 grp=10 n=10 "HELL0W0RL1" th=50
+[ 246.6s] === DAY: "HELL0 W0RL1"  (10 chu, conf TB 83.8%, infer 440ms, tot 853ms) ===
+[ 247.4s] [LINE] ink=10351 grp=10 n=10 "HELL0W0RLD" th=50
+[ 247.4s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.8%, infer 352ms, tot 766ms) ===
+[ 249.2s] [LINE] ink=2796 grp=12 n=12 "t111IAN1JHIN" th=50
+[ 249.9s] [LINE] ink=1749 grp=7 n=7 "IAFOEr2" th=50
+[ 250.6s] [LINE] ink=6650 grp=8 n=8 "HELL0W0R" th=50
+[ 250.7s] === DAY: "HELL0 W0R"  (8 chu, conf TB 88.8%, infer 351ms, tot 756ms) ===
+[ 251.4s] [LINE] ink=13421 grp=8 n=8 "HELLOW0R" th=50
+[ 251.5s] === DAY: "HELLO W0R"  (8 chu, conf TB 88.6%, infer 353ms, tot 771ms) ===
+[ 252.3s] [LINE] ink=10783 grp=10 n=10 "LELL0W0RLD" th=50
+[ 252.3s] === DAY: "LELL0 W0RLD"  (10 chu, conf TB 86.7%, infer 441ms, tot 855ms) ===
+[ 253.1s] [LINE] ink=8442 grp=9 n=9 "LDELL0W0R" th=50
+[ 253.2s] === DAY: "LD
+[ 253.2s] ELL0 W0R"  (9 chu, conf TB 90.8%, infer 396ms, tot 806ms) ===
+[ 254.0s] [LINE] ink=11421 grp=10 n=10 "HELL0W0RLD" th=50
+[ 254.0s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.1%, infer 440ms, tot 855ms) ===
+[ 254.8s] [LINE] ink=8842 grp=8 n=8 "HELL0W0R" th=50
+[ 254.8s] === DAY: "HELL0 W0R"  (8 chu, conf TB 84.3%, infer 353ms, tot 760ms) ===
+[ 255.5s] [LINE] ink=7570 grp=8 n=8 "HELL0W0R" th=50
+[ 256.3s] [LINE] ink=6990 grp=9 n=9 "HELL0W0RI" th=50
+[ 257.1s] [LINE] ink=11674 grp=10 n=10 "HELLOW0RLD" th=50
+[ 257.2s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 88.8%, infer 440ms, tot 856ms) ===
+[ 257.9s] [LINE] ink=7825 grp=8 n=8 "LL0W0RLD" th=50
+[ 257.9s] === DAY: "LL0 W0RLD"  (8 chu, conf TB 88.1%, infer 352ms, tot 759ms) ===
+[ 258.7s] [LINE] ink=2432 grp=9 n=9 "ZOIeTaTTC" th=50
+[ 259.6s] [LINE] ink=5933 grp=10 n=10 "HELL0W0RLD" th=50
+[ 259.6s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.0%, infer 440ms, tot 844ms) ===
+[ 261.2s] [LINE] ink=7787 grp=8 n=8 "HELL0W0R" th=50
+[ 261.9s] [LINE] ink=6399 grp=7 n=7 "HELL0WO" th=50
+[ 262.0s] === DAY: "HELL0 WO"  (7 chu, conf TB 85.3%, infer 309ms, tot 711ms) ===
+[ 262.6s] [LINE] ink=4165 grp=6 n=6 "HEe0WQ" th=50
+[ 262.6s] === DAY: "HE e0 W Q"  (6 chu, conf TB 69.5%, infer 264ms, tot 661ms) ===
+[ 263.5s] [LINE] ink=9568 grp=10 n=10 "1ELL0W0RLD" th=50
+[ 263.5s] === DAY: "1ELL0 W0RLD"  (10 chu, conf TB 89.7%, infer 441ms, tot 852ms) ===
+[ 264.2s] [LINE] ink=7270 grp=6 n=6 "0W0RLU" th=50
+[ 264.2s] === DAY: "0 W0RLU"  (6 chu, conf TB 83.9%, infer 265ms, tot 671ms) ===
+[ 264.8s] [LINE] ink=3471 grp=4 n=4 "UIEI" th=50
+[ 265.6s] [LINE] ink=5565 grp=10 n=10 "HELL0W0RLD" th=50
+[ 265.7s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.4%, infer 440ms, tot 843ms) ===
+[ 266.6s] [LINE] ink=2767 grp=11 n=11 "HEIIJIIJftD" th=50
+[ 267.4s] [LINE] ink=7063 grp=10 n=10 "HELL0W0RLD" th=50
+[ 269.1s] [LINE] ink=9517 grp=10 n=10 "HELLOW0RLD" th=50
+[ 270.0s] [LINE] ink=6858 grp=10 n=10 "HELL0W0RLD" th=50
+[ 286.4s] [LINE] ink=7527 grp=10 n=10 "HELL0WORLD" th=50
+[ 287.1s] [LINE] ink=7462 grp=10 n=10 "HELL0W0RLD" th=50
+[ 297.7s] [LINE] ink=8347 grp=10 n=10 "HELL0W0RLD" th=50
+[ 310.5s] [LINE] ink=9087 grp=10 n=10 "HELLOW0RLD" th=50
+[ 311.2s] [LINE] ink=10578 grp=10 n=10 "HELL0W0RLD" th=50
+[ 312.7s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=245.9/246.0/246.2ms pre=155.0/154.8/160.7ms inf=321.5/308.9/441.0ms tot=730.9/716.0/869.0ms (mean/p50/p95)
+[ 312.7s] [MEM] up=311s free_int=61464 min_int=57080 free_psram=5229344
+[ 327.6s] [LINE] ink=6691 grp=10 n=10 "HELL0W0RLD" th=50
+[ 331.5s] [LINE] ink=7895 grp=10 n=10 "HELLOW0RLD" th=50
+[ 332.4s] [LINE] ink=6497 grp=10 n=10 "HELL0W0RLD" th=50
+[ 351.4s] [LINE] ink=6264 grp=10 n=10 "HELL0WDRLD" th=50
+[ 352.1s] [LINE] ink=6241 grp=10 n=10 "HELL0W0RLD" th=50
+[ 358.6s] [LINE] ink=6414 grp=10 n=10 "HELL0W0RLD" th=50
+[ 383.1s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=246.1/246.1/246.3ms pre=153.8/153.4/156.2ms inf=288.1/308.4/397.7ms tot=693.7/713.6/805.5ms (mean/p50/p95)
+[ 383.1s] [MEM] up=382s free_int=61464 min_int=57080 free_psram=5229344
+[ 386.6s] [LINE] ink=6688 grp=10 n=10 "HELL0W0RLD" th=50
+[ 413.9s] [LINE] ink=6178 grp=10 n=10 "HELL0WDRLD" th=50
+[ 414.7s] [LINE] ink=6145 grp=10 n=10 "HELL0W0RLD" th=50
+[ 415.5s] [LINE] ink=4336 grp=9 n=9 "HELL0N3QD" th=50
+[ 416.3s] [LINE] ink=8073 grp=10 n=10 "HELLOW0RLD" th=50
+[ 416.3s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 89.2%, infer 440ms, tot 848ms) ===
+[ 417.2s] [LINE] ink=7844 grp=10 n=10 "HELL0W0RLD" th=50
+[ 417.2s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 88.3%, infer 440ms, tot 849ms) ===
+[ 418.9s] [LINE] ink=6218 grp=10 n=10 "HELL0W0RLD" th=50
+[ 421.0s] [LINE] ink=7055 grp=10 n=10 "HELLOW0RLD" th=50
+[ 421.9s] [LINE] ink=6844 grp=10 n=10 "HELL0W0RLD" th=50
+[ 422.7s] [LINE] ink=3974 grp=8 n=8 "HELIOHID" th=50
+[ 423.5s] [LINE] ink=6947 grp=10 n=10 "HELL0W0RLD" th=50
+[ 432.5s] [LINE] ink=8164 grp=10 n=10 "HELLOW0RLD" th=50
+[ 433.3s] [LINE] ink=7007 grp=10 n=10 "HELL0W0RLD" th=50
+[ 436.2s] [LINE] ink=7475 grp=10 n=10 "HELLOW0RLD" th=50
+[ 437.0s] [LINE] ink=6696 grp=10 n=10 "HELL0W0RLD" th=50
+[ 444.0s] [LINE] ink=8556 grp=10 n=10 "HELLOW0RLD" th=50
+[ 444.9s] [LINE] ink=7396 grp=10 n=10 "HELL0W0RLD" th=50
+[ 445.7s] [LINE] ink=9986 grp=9 n=9 "HELLOWORW" th=50
+[ 446.6s] [LINE] ink=7760 grp=10 n=10 "HELL0W0RLO" th=50
+[ 446.6s] === DAY: "HELL0 W0RLO"  (10 chu, conf TB 86.1%, infer 440ms, tot 848ms) ===
+[ 447.4s] [LINE] ink=8883 grp=10 n=10 "HELL0W0RLD" th=50
+[ 447.4s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.3%, infer 396ms, tot 806ms) ===
+[ 448.2s] [LINE] ink=10031 grp=9 n=9 "HELLOW0RW" th=50
+[ 448.3s] === DAY: "HELLO W0RW"  (9 chu, conf TB 88.8%, infer 397ms, tot 808ms) ===
+[ 449.1s] [LINE] ink=7095 grp=10 n=10 "HELL0W0RLD" th=50
+[ 449.1s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.5%, infer 440ms, tot 846ms) ===
+[ 450.8s] [LINE] ink=9423 grp=9 n=9 "HELLOWORW" th=50
+[ 451.6s] [LINE] ink=7089 grp=10 n=10 "HELL0W0RLD" th=50
+[ 454.7s] [LINE] ink=7769 grp=10 n=10 "HELLOW0RLD" th=50
+[ 455.5s] [LINE] ink=7876 grp=10 n=10 "HELL0W0RLD" th=50
+[ 456.9s] [LINE] ink=8178 grp=10 n=10 "HELLOW0RLD" th=50
+[ 457.8s] [LINE] ink=8529 grp=10 n=10 "HELL0W0RLD" th=50
+[ 457.8s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=246.0/246.0/246.3ms pre=154.4/154.1/156.9ms inf=329.4/352.2/440.9ms tot=736.6/751.3/850.7ms (mean/p50/p95)
+[ 457.8s] [MEM] up=456s free_int=61464 min_int=57080 free_psram=5229344
+[ 461.7s] [LINE] ink=9857 grp=10 n=10 "HELLOW0RLD" th=50
+[ 462.6s] [LINE] ink=7076 grp=10 n=10 "HELL0W0RLD" th=50
+[ 467.8s] [LINE] ink=8589 grp=10 n=10 "HELL0W0RLD" th=50
+[ 494.1s] [LINE] ink=7026 grp=10 n=10 "HELLOW0RLD" th=50
+[ 494.7s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 92.3%, infer 220ms, tot 628ms) ===
+[ 495.6s] [LINE] ink=7672 grp=10 n=10 "HELL0W0RLD" th=50
+[ 496.4s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 91.8%, infer 441ms, tot 847ms) ===
+[ 499.3s] [LINE] ink=7821 grp=10 n=10 "HELL0W0RLD" th=50
+[ 504.8s] [LINE] ink=4741 grp=10 n=10 "HELL0WQRED" th=50
+[ 505.7s] [LINE] ink=3723 grp=11 n=11 "f1FLJabn7I2" th=50
+[ 506.5s] [LINE] ink=8153 grp=10 n=10 "HELL0W0RLD" th=50
+[ 510.6s] [LINE] ink=4511 grp=11 n=11 "t1E1L0N56I0" th=50
+[ 511.4s] [LINE] ink=7982 grp=10 n=10 "HELL0W0RLD" th=50
+[ 512.3s] [LINE] ink=4999 grp=10 n=10 "HELL0NURLD" th=50
+[ 513.2s] [LINE] ink=6710 grp=10 n=10 "HELL0W0RLD" th=50
+[ 516.4s] [LINE] ink=3865 grp=13 n=13 "f1F1I01NrJPID" th=50
+[ 517.3s] [LINE] ink=6733 grp=10 n=10 "HELL0W0RLD" th=50
+[ 529.9s] [LINE] ink=7510 grp=10 n=10 "HELLOW0RLD" th=50
+[ 530.8s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 88.7%, infer 441ms, tot 845ms) ===
+[ 532.3s] [LINE] ink=7761 grp=10 n=10 "HELL0W0RLD" th=50
+[ 533.2s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.3%, infer 397ms, tot 803ms) ===
+[ 534.0s] [LINE] ink=7475 grp=9 n=9 "HELLOW0RW" th=50
+[ 534.0s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=245.8/245.8/246.3ms pre=154.6/154.5/157.8ms inf=344.8/352.9/441.6ms tot=752.0/759.7/858.7ms (mean/p50/p95)
+[ 534.0s] [MEM] up=533s free_int=61464 min_int=57080 free_psram=5229344
+[ 534.8s] [LINE] ink=7370 grp=10 n=10 "HELL0W0RLD" th=50
+[ 540.8s] [LINE] ink=8358 grp=10 n=10 "HELL0W0RLD" th=50
+[ 543.3s] [LINE] ink=7975 grp=9 n=9 "HELLOWORW" th=50
+[ 544.2s] [LINE] ink=6674 grp=10 n=10 "HELL0W0RLD" th=50
+[ 546.6s] [LINE] ink=8704 grp=9 n=9 "HELL0WORW" th=50
+[ 547.4s] [LINE] ink=5895 grp=10 n=10 "HELL0W0RLD" th=50
+[ 554.5s] [LINE] ink=6175 grp=10 n=10 "HELLOW0RLD" th=50
+[ 555.2s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 86.6%, infer 309ms, tot 716ms) ===
+[ 556.0s] [LINE] ink=8925 grp=10 n=10 "HELL0W0RLD" th=50
+[ 556.8s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 91.6%, infer 308ms, tot 715ms) ===
+[ 569.6s] [LINE] ink=3900 grp=10 n=10 "4ELL0WDRLD" th=50
+[ 570.4s] [LINE] ink=7254 grp=10 n=10 "HELL0W0RLD" th=50
+[ 579.3s] [LINE] ink=6994 grp=10 n=10 "HELL0W0RLD" th=50
+[ 580.1s] [LINE] ink=7474 grp=10 n=10 "HELLOW0RLD" th=50
+[ 581.0s] [LINE] ink=11804 grp=9 n=9 "HELLOW0RW" th=50
+[ 581.8s] [LINE] ink=8286 grp=10 n=10 "HELL0W0RLD" th=50
+[ 582.7s] [LINE] ink=6368 grp=10 n=10 "HELLOWORLD" th=50
+[ 582.7s] === DAY: "HELLO WORLD"  (10 chu, conf TB 90.8%, infer 440ms, tot 846ms) ===
+[ 583.5s] [LINE] ink=6915 grp=10 n=10 "HELL0W0RLD" th=50
+[ 583.5s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.3%, infer 352ms, tot 758ms) ===
+[ 592.6s] [LINE] ink=4503 grp=11 n=11 "t1EL10WURLD" th=50
+[ 593.5s] [LINE] ink=8722 grp=10 n=10 "HELL0W0RLD" th=50
+[ 602.0s] [LINE] ink=8491 grp=10 n=10 "HELLOW0RLD" th=50
+[ 602.7s] [LINE] ink=6707 grp=10 n=10 "HELL0W0RLD" th=50
+[ 603.5s] [LINE] ink=7099 grp=9 n=9 "HELLOW0RW" th=50
+[ 604.4s] [LINE] ink=7599 grp=10 n=10 "HELL0W0RLD" th=50
+[ 606.6s] [LINE] ink=7853 grp=10 n=10 "HELL0WDRLD" th=50
+[ 607.4s] [LINE] ink=7457 grp=10 n=10 "HELL0W0RLD" th=50
+[ 612.6s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=245.9/245.9/246.4ms pre=154.9/154.7/158.5ms inf=367.8/396.6/441.5ms tot=775.5/803.0/851.2ms (mean/p50/p95)
+[ 612.6s] [MEM] up=611s free_int=61464 min_int=57080 free_psram=5229344
+[ 617.9s] [LINE] ink=9598 grp=9 n=9 "HELL0WORW" th=50
+[ 618.8s] [LINE] ink=5952 grp=10 n=10 "HELL0W0RLD" th=50
+[ 621.3s] [LINE] ink=5987 grp=10 n=10 "HELL0W0RLD" th=50
+[ 628.5s] [LINE] ink=4137 grp=12 n=12 "11FI10WIJKID" th=50
+[ 629.4s] [LINE] ink=8087 grp=10 n=10 "HELLOW0RLD" th=50
+[ 629.4s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 90.6%, infer 441ms, tot 848ms) ===
+[ 630.3s] [LINE] ink=7124 grp=10 n=10 "HELL0W0RLD" th=50
+[ 630.3s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 88.2%, infer 441ms, tot 848ms) ===
+[ 639.6s] [LINE] ink=10618 grp=10 n=10 "1ELL0W0RLD" th=50
+[ 640.4s] [LINE] ink=8110 grp=10 n=10 "HELL0W0RLD" th=50
+[ 641.2s] [LINE] ink=7812 grp=10 n=10 "HELLOW0RLD" th=50
+[ 642.1s] [LINE] ink=6891 grp=10 n=10 "HELL0W0RLD" th=50
+[ 646.6s] [LINE] ink=4084 grp=10 n=10 "EE2bNbJRLD" th=50
+[ 647.4s] [LINE] ink=7827 grp=10 n=10 "HELL0W0RLD" th=50
+[ 657.8s] [LINE] ink=5170 grp=10 n=10 "HELL0W0RLD" th=50
+[ 660.5s] [LINE] ink=3212 grp=13 n=13 "I1L1IAAIIIVID" th=50
+[ 661.3s] [LINE] ink=8409 grp=10 n=10 "HELL0W0RLD" th=50
+[ 664.7s] [LINE] ink=11449 grp=9 n=9 "HELLOWORW" th=50
+[ 665.6s] [LINE] ink=5379 grp=10 n=10 "HELL0W0RLD" th=50
+[ 678.7s] [LINE] ink=10611 grp=9 n=9 "HELL0W0RW" th=50
+[ 679.6s] [LINE] ink=9325 grp=10 n=10 "HELL0W0RLD" th=50
+[ 683.8s] [LINE] ink=8168 grp=10 n=10 "HELL0W0RLO" th=50
+[ 684.7s] [LINE] ink=7566 grp=10 n=10 "HELLOW0RLD" th=50
+[ 685.5s] [LINE] ink=2620 grp=9 n=9 "HELIJhUI2" th=50
+[ 686.3s] [LINE] ink=5984 grp=10 n=10 "HELL0W0RLD" th=50
+[ 687.1s] [LINE] ink=5977 grp=10 n=10 "HELL0WDRLD" th=50
+[ 687.1s] === DAY: "HELL0 WDRLD"  (10 chu, conf TB 88.6%, infer 397ms, tot 801ms) ===
+[ 687.9s] [LINE] ink=7065 grp=10 n=10 "HELL0W0RLD" th=50
+[ 687.9s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 91.3%, infer 352ms, tot 759ms) ===
+[ 689.6s] [LINE] ink=6003 grp=10 n=10 "HELLOW0RLD" th=50
+[ 690.4s] [LINE] ink=5979 grp=10 n=10 "HELL0W0RLD" th=50
+[ 690.5s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=246.0/246.0/246.5ms pre=154.8/155.0/160.1ms inf=361.1/395.9/441.5ms tot=768.7/792.7/853.9ms (mean/p50/p95)
+[ 690.5s] [MEM] up=689s free_int=61464 min_int=57080 free_psram=5229344
+[ 695.5s] [LINE] ink=7166 grp=10 n=10 "HELLOW0RLD" th=50
+[ 696.3s] [LINE] ink=7306 grp=10 n=10 "HELL0W0RLD" th=50
+[ 700.4s] [LINE] ink=3875 grp=10 n=10 "HELL0WORLD" th=50
+[ 701.2s] [LINE] ink=3085 grp=10 n=10 "HELL0W0RLD" th=50
+[ 705.2s] [LINE] ink=6552 grp=10 n=10 "HELL0W0RLD" th=50
+[ 714.7s] [LINE] ink=2661 grp=8 n=8 "HESnIEtD" th=50
+[ 715.5s] [LINE] ink=5580 grp=10 n=10 "HELL0W0RLD" th=50
+[ 718.1s] [LINE] ink=3806 grp=10 n=10 "HELLgXVRLD" th=50
+[ 718.9s] [LINE] ink=7353 grp=10 n=10 "HELL0W0RLD" th=50
+[ 719.7s] [LINE] ink=8447 grp=10 n=10 "HELLOW0RLD" th=50
+[ 720.6s] [LINE] ink=5914 grp=10 n=10 "HELL0W0RLD" th=50
+[ 723.0s] [LINE] ink=8554 grp=10 n=10 "HELLOWORLD" th=50
+[ 723.8s] [LINE] ink=7254 grp=10 n=10 "HELL0W0RLD" th=50
+[ 724.5s] [LINE] ink=3979 grp=6 n=6 "E2fRLD" th=50
+[ 725.3s] [LINE] ink=8119 grp=10 n=10 "HELLOW0RLD" th=50
+[ 725.3s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 91.6%, infer 439ms, tot 848ms) ===
+[ 727.0s] [LINE] ink=6631 grp=10 n=10 "HELL0W0RLD" th=50
+[ 727.8s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 92.3%, infer 264ms, tot 669ms) ===
+[ 729.3s] [LINE] ink=4954 grp=10 n=10 "HELLOWNRLD" th=50
+[ 730.2s] [LINE] ink=6187 grp=10 n=10 "HELL0W0RLD" th=50
+[ 730.3s] cam_hal: FB-OVF
+[ 730.3s] cam_hal: FB-OVF
+[ 731.9s] [LINE] ink=8392 grp=10 n=10 "HELLOW0RLD" th=50
+[ 732.7s] [LINE] ink=7325 grp=10 n=10 "HELL0W0RLD" th=50
+[ 735.1s] [LINE] ink=4791 grp=11 n=11 "t1E1L0N0RLD" th=50
+[ 736.0s] [LINE] ink=6705 grp=10 n=10 "HELL0W0RLD" th=50
+[ 737.7s] [LINE] ink=8495 grp=10 n=10 "HELLOW0RLD" th=50
+[ 738.6s] [LINE] ink=7018 grp=10 n=10 "HELL0W0RLD" th=50
+[ 739.4s] [LINE] ink=9979 grp=10 n=10 "HELL0WORLD" th=50
+[ 740.3s] [LINE] ink=7063 grp=10 n=10 "HELLOW0RLD" th=50
+[ 741.2s] [LINE] ink=8076 grp=10 n=10 "HELL0W0RLD" th=50
+[ 747.1s] [LINE] ink=6682 grp=10 n=10 "HELL0WORLD" th=50
+[ 747.9s] [LINE] ink=5746 grp=10 n=10 "HELL0W0RLD" th=50
+[ 751.2s] [LINE] ink=7599 grp=9 n=9 "HELL0WORW" th=50
+[ 752.1s] [LINE] ink=12503 grp=10 n=10 "HELLOW0RLD" th=50
+[ 752.1s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 88.9%, infer 440ms, tot 857ms) ===
+[ 753.0s] [LINE] ink=5695 grp=10 n=10 "HELL0W0RLD" th=50
+[ 753.0s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 91.6%, infer 440ms, tot 844ms) ===
+[ 753.8s] [LINE] ink=5431 grp=10 n=10 "HELLOW0RLD" th=50
+[ 753.9s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 91.6%, infer 441ms, tot 844ms) ===
+[ 754.7s] [LINE] ink=7894 grp=10 n=10 "HELL0WORLD" th=50
+[ 754.7s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 88.3%, infer 396ms, tot 804ms) ===
+[ 755.5s] [LINE] ink=5991 grp=10 n=10 "HELL0W0RLD" th=50
+[ 756.4s] [LINE] ink=7377 grp=10 n=10 "HELLOW0RLD" th=50
+[ 757.3s] [LINE] ink=7305 grp=10 n=10 "HELL0W0RLD" th=50
+[ 761.9s] [LINE] ink=3520 grp=6 n=6 "HESNIO" th=50
+[ 762.7s] [LINE] ink=8109 grp=10 n=10 "HELLOW0RLD" th=50
+[ 762.7s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 87.7%, infer 440ms, tot 848ms) ===
+[ 763.5s] [LINE] ink=4044 grp=7 n=7 "HEL3HED" th=50
+[ 763.5s] === DAY: "HEL 3 H E D"  (7 chu, conf TB 82.3%, infer 308ms, tot 706ms) ===
+[ 764.3s] [LINE] ink=7009 grp=10 n=10 "HELL0W0RLD" th=50
+[ 764.3s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.7%, infer 440ms, tot 846ms) ===
+[ 767.8s] [LINE] ink=7251 grp=10 n=10 "HELL0W0RLD" th=50
+[ 772.9s] [LINE] ink=7016 grp=10 n=10 "HELLOW0RLD" th=50
+[ 772.9s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=246.2/246.2/246.8ms pre=153.8/153.8/159.9ms inf=406.9/440.5/441.4ms tot=814.4/845.9/861.6ms (mean/p50/p95)
+[ 772.9s] [MEM] up=772s free_int=61464 min_int=57080 free_psram=5229344
+[ 773.7s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 90.2%, infer 308ms, tot 713ms) ===
+[ 774.5s] [LINE] ink=7470 grp=10 n=10 "HELL0WORLD" th=50
+[ 775.4s] [LINE] ink=7820 grp=10 n=10 "HELL0W0RLD" th=50
+[ 775.4s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 91.5%, infer 441ms, tot 849ms) ===
+[ 776.9s] [LINE] ink=10581 grp=10 n=10 "HELLOWORLO" th=50
+[ 777.6s] [LINE] ink=7748 grp=10 n=10 "HELLOWORLD" th=50
+[ 777.7s] === DAY: "HELLO WORLD"  (10 chu, conf TB 89.1%, infer 264ms, tot 671ms) ===
+[ 778.5s] [LINE] ink=5617 grp=10 n=10 "HELL0W0RLD" th=50
+[ 779.3s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.9%, infer 396ms, tot 800ms) ===
+[ 785.2s] [LINE] ink=8914 grp=10 n=10 "HELL0W0RLO" th=50
+[ 786.1s] [LINE] ink=7599 grp=10 n=10 "HELL0W0RLD" th=50
+[ 788.4s] [LINE] ink=6769 grp=10 n=10 "HELL0WDRLD" th=50
+[ 789.3s] [LINE] ink=7114 grp=10 n=10 "HELL0W0RLD" th=50
+[ 790.1s] [LINE] ink=9018 grp=9 n=9 "HELLOWORW" th=50
+[ 790.9s] [LINE] ink=7071 grp=10 n=10 "HELL0W0RLD" th=50
+[ 798.6s] [LINE] ink=4349 grp=10 n=10 "tELL0W0RLD" th=50
+[ 799.4s] [LINE] ink=7038 grp=10 n=10 "HELL0WDRLD" th=50
+[ 799.5s] cam_hal: FB-OVF
+[ 799.6s] cam_hal: FB-OVF
+[ 800.0s] cam_hal: FB-OVF
+[ 800.1s] cam_hal: FB-OVF
+[ 800.2s] === DAY: "HELL0 WDRLD"  (10 chu, conf TB 92.1%, infer 308ms, tot 714ms) ===
+[ 801.0s] [LINE] ink=7378 grp=10 n=10 "HELL0W0RLD" th=50
+[ 801.9s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.2%, infer 396ms, tot 802ms) ===
+[ 807.2s] [LINE] ink=3363 grp=6 n=6 "TESMED" th=50
+[ 808.1s] [LINE] ink=7837 grp=9 n=9 "HELL0W0RW" th=50
+[ 808.1s] === DAY: "HELL0 W0RW"  (9 chu, conf TB 89.7%, infer 396ms, tot 802ms) ===
+[ 808.9s] [LINE] ink=6651 grp=10 n=10 "HELL0W0RLD" th=50
+[ 808.9s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.7%, infer 440ms, tot 845ms) ===
+[ 810.7s] [LINE] ink=8150 grp=10 n=10 "HELL0WORLD" th=50
+[ 811.5s] [LINE] ink=7214 grp=10 n=10 "HELL0W0RLD" th=50
+[ 814.1s] [LINE] ink=9158 grp=10 n=10 "HELL0WORLD" th=50
+[ 814.8s] [LINE] ink=1268 grp=6 n=6 "OfeItS" th=50
+[ 815.6s] [LINE] ink=7642 grp=10 n=10 "HELL0W0RLD" th=50
+[ 816.5s] [LINE] ink=7338 grp=10 n=10 "W0RLDHELL0" th=50
+[ 816.5s] === DAY: "W0RLD
+[ 816.5s] HELL0"  (10 chu, conf TB 91.6%, infer 440ms, tot 848ms) ===
+[ 817.4s] [LINE] ink=7259 grp=10 n=10 "HELL0W0RLD" th=50
+[ 817.4s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 93.1%, infer 440ms, tot 847ms) ===
+[ 820.6s] [LINE] ink=5226 grp=10 n=10 "HELL0W0RLD" th=50
+[ 834.2s] [LINE] ink=1974 grp=6 n=6 "I2CUfI" th=50
+[ 835.1s] [LINE] ink=6537 grp=10 n=10 "HELL0W0RLD" th=50
+[ 836.0s] [LINE] ink=6786 grp=10 n=10 "HELLOWORLD" th=50
+[ 836.8s] === DAY: "HELLO WORLD"  (10 chu, conf TB 90.1%, infer 396ms, tot 801ms) ===
+[ 837.6s] [LINE] ink=6433 grp=10 n=10 "HELL0W0RLD" th=50
+[ 838.5s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.3%, infer 440ms, tot 845ms) ===
+[ 840.3s] [LINE] ink=4616 grp=11 n=11 "I1ILLGNJRLD" th=50
+[ 841.1s] [LINE] ink=9213 grp=10 n=10 "HELL0W0RLD" th=50
+[ 842.8s] [LINE] ink=6331 grp=10 n=10 "LDHELL0W0R" th=50
+[ 843.6s] [LINE] ink=7968 grp=10 n=10 "HELL0W0RLD" th=50
+[ 844.5s] [LINE] ink=8647 grp=10 n=10 "HELLOWORLD" th=50
+[ 845.4s] [LINE] ink=4060 grp=12 n=12 "t1I11nWLJRID" th=50
+[ 846.3s] [LINE] ink=7000 grp=10 n=10 "HELL0W0RLD" th=50
+[ 847.1s] [LINE] ink=9080 grp=9 n=9 "HELL0W0RW" th=50
+[ 847.1s] === DAY: "HELL0 W0RW"  (9 chu, conf TB 89.5%, infer 397ms, tot 806ms) ===
+[ 848.0s] [LINE] ink=9048 grp=10 n=10 "HELL0W0RLD" th=50
+[ 848.0s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.6%, infer 440ms, tot 850ms) ===
+[ 851.4s] [LINE] ink=8522 grp=10 n=10 "HELL0W0RLO" th=50
+[ 852.5s] [LINE] ink=3143 grp=15 n=15 "11111r1AIIIHIIJ" th=50
+[ 853.4s] [LINE] ink=1145 grp=11 n=11 "I1IfIIJHh1J" th=50
+[ 853.4s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=246.0/246.1/246.7ms pre=153.4/153.5/158.0ms inf=386.2/398.0/441.7ms tot=793.7/820.6/863.5ms (mean/p50/p95)
+[ 853.4s] [MEM] up=852s free_int=61464 min_int=57080 free_psram=5229344
+[ 854.2s] [LINE] ink=6195 grp=10 n=10 "HELL0W0RLD" th=50
+[ 856.8s] [LINE] ink=6303 grp=10 n=10 "HELLOWORLD" th=50
+[ 857.7s] === DAY: "HELLO WORLD"  (10 chu, conf TB 89.1%, infer 440ms, tot 846ms) ===
+[ 858.5s] [LINE] ink=6434 grp=10 n=10 "HELL0W0RLD" th=50
+[ 859.3s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 91.3%, infer 396ms, tot 801ms) ===
+[ 861.1s] [LINE] ink=6857 grp=10 n=10 "HELLOW0RLD" th=50
+[ 861.9s] [LINE] ink=6853 grp=10 n=10 "HELL0W0RLD" th=50
+[ 863.6s] [LINE] ink=6965 grp=10 n=10 "HELLOW0RLD" th=50
+[ 864.5s] [LINE] ink=6654 grp=10 n=10 "HELL0W0RLD" th=50
+[ 867.8s] [LINE] ink=2652 grp=8 n=8 "WEM1NSI2" th=50
+[ 868.6s] [LINE] ink=7153 grp=10 n=10 "HELL0W0RLD" th=50
+[ 870.4s] [LINE] ink=3908 grp=11 n=11 "F1EIL0W0RLD" th=50
+[ 871.2s] [LINE] ink=6053 grp=10 n=10 "HELL0W0RLD" th=50
+[ 875.5s] [LINE] ink=7774 grp=10 n=10 "HELL0W0RLO" th=50
+[ 876.4s] [LINE] ink=6146 grp=10 n=10 "HELL0W0RLD" th=50
+[ 877.2s] [LINE] ink=5799 grp=10 n=10 "HELL0W0RLD" th=50
+[ 879.8s] [LINE] ink=6170 grp=10 n=10 "HELLOW0RLD" th=50
+[ 880.6s] [LINE] ink=6981 grp=9 n=9 "HELL0W0RW" th=50
+[ 881.5s] [LINE] ink=4051 grp=12 n=12 "W1JVIDI11110" th=50
+[ 882.4s] [LINE] ink=7814 grp=10 n=10 "HELLOW0RLD" th=50
+[ 882.4s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 89.1%, infer 441ms, tot 848ms) ===
+[ 883.3s] [LINE] ink=6015 grp=10 n=10 "HELL0W0RLD" th=50
+[ 883.3s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 89.5%, infer 441ms, tot 846ms) ===
+[ 885.8s] [LINE] ink=6997 grp=10 n=10 "HELLOW0RLD" th=50
+[ 886.7s] [LINE] ink=6966 grp=10 n=10 "HELL0W0RLD" th=50
+[ 888.2s] [LINE] ink=1476 grp=6 n=6 "CtEJFI" th=50
+[ 889.1s] [LINE] ink=6870 grp=10 n=10 "LDHELL0W0R" th=50
+[ 889.1s] === DAY: "LD
+[ 889.1s] HELL0 W0R"  (10 chu, conf TB 90.4%, infer 440ms, tot 847ms) ===
+[ 890.0s] [LINE] ink=6413 grp=10 n=10 "HELL0W0RLD" th=50
+[ 890.0s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 91.6%, infer 441ms, tot 846ms) ===
+[ 895.9s] [LINE] ink=7905 grp=10 n=10 "HELLOW0RLD" th=50
+[ 896.8s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 86.0%, infer 440ms, tot 848ms) ===
+[ 897.6s] [LINE] ink=7342 grp=10 n=10 "HELL0W0RLD" th=50
+[ 898.4s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.8%, infer 352ms, tot 758ms) ===
+[ 899.2s] [LINE] ink=5297 grp=10 n=10 "HELLOWORLD" th=50
+[ 900.0s] [LINE] ink=7553 grp=10 n=10 "HELL0W0RLD" th=50
+[ 902.4s] [LINE] ink=6687 grp=10 n=10 "HELLOW0RLD" th=50
+[ 903.3s] [LINE] ink=8743 grp=10 n=10 "HELL0W0RLD" th=50
+[ 904.0s] cam_hal: FB-OVF
+[ 904.0s] cam_hal: FB-OVF
+[ 905.0s] [LINE] ink=6075 grp=10 n=10 "HELLOW0RLD" th=50
+[ 905.9s] [LINE] ink=4135 grp=12 n=12 "L1111nWIJP1I" th=50
+[ 906.8s] [LINE] ink=6576 grp=10 n=10 "HELL0W0RLD" th=50
+[ 911.7s] [LINE] ink=6911 grp=10 n=10 "HELL0WDRLD" th=50
+[ 912.5s] [LINE] ink=6901 grp=10 n=10 "HELL0W0RLD" th=50
+[ 926.4s] [LINE] ink=6399 grp=10 n=10 "HELL0W0RLD" th=50
+[ 932.0s] [LINE] ink=8006 grp=10 n=10 "HELLOW0RLD" th=50
+[ 932.9s] [LINE] ink=7284 grp=10 n=10 "HELL0W0RLD" th=50
+[ 935.4s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=246.2/246.2/246.7ms pre=153.3/153.6/155.6ms inf=402.9/440.4/441.8ms tot=809.7/845.1/861.5ms (mean/p50/p95)
+[ 935.4s] [MEM] up=934s free_int=61464 min_int=57080 free_psram=5229344
+[ 940.3s] [LINE] ink=1275 grp=7 n=7 "IIfIKf4" th=50
+[ 941.2s] [LINE] ink=7437 grp=10 n=10 "HELL0W0RLD" th=50
+[ 958.0s] [LINE] ink=9316 grp=10 n=10 "HELLOW0RLD" th=50
+[ 958.8s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 87.6%, infer 440ms, tot 852ms) ===
+[ 959.7s] [LINE] ink=8848 grp=10 n=10 "HELL0W0RLD" th=50
+[ 960.6s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 88.7%, infer 440ms, tot 847ms) ===
+[ 963.2s] [LINE] ink=10239 grp=10 n=10 "HELL0W0RLD" th=50
+[ 968.3s] [LINE] ink=8832 grp=10 n=10 "HELL0WORLO" th=50
+[ 969.1s] [LINE] ink=10065 grp=9 n=9 "HELL0W0RL" th=50
+[ 969.8s] [LINE] ink=2228 grp=7 n=7 "rEeKIAI" th=50
+[ 969.9s] === DAY: "rE e KI A I"  (7 chu, conf TB 69.0%, infer 308ms, tot 702ms) ===
+[ 970.5s] [LINE] ink=3118 grp=4 n=4 "EaID" th=50
+[ 970.5s] === DAY: "E a I D"  (4 chu, conf TB 68.8%, infer 176ms, tot 571ms) ===
+[ 971.4s] [LINE] ink=4723 grp=11 n=11 "HEL30WI1RLD" th=50
+[ 971.4s] === DAY: "HEL30 WI1RLD"  (11 chu, conf TB 70.6%, infer 485ms, tot 885ms) ===
+[ 972.1s] [LINE] ink=2180 grp=7 n=7 "EgAFI2J" th=50
+[ 972.1s] === DAY: "E g AF I2 J"  (7 chu, conf TB 72.9%, infer 308ms, tot 701ms) ===
+[ 973.0s] [LINE] ink=8852 grp=10 n=10 "HELL0WORLD" th=50
+[ 973.0s] === DAY: "HELL0 WORLD"  (10 chu, conf TB 86.0%, infer 440ms, tot 850ms) ===
+[ 973.8s] [LINE] ink=8762 grp=10 n=10 "HELLOW0RLD" th=50
+[ 973.8s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 91.2%, infer 440ms, tot 850ms) ===
+[ 974.6s] [LINE] ink=8705 grp=10 n=10 "HELL0W0RLD" th=50
+[ 974.6s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 90.3%, infer 352ms, tot 762ms) ===
+[ 975.5s] [LINE] ink=8849 grp=10 n=10 "HELLOW0RLD" th=50
+[ 975.5s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 90.7%, infer 440ms, tot 850ms) ===
+[ 976.3s] [LINE] ink=8525 grp=9 n=9 "HELL0W0RL" th=50
+[ 977.1s] [LINE] ink=5104 grp=9 n=9 "HELL0W3ED" th=50
+[ 977.1s] === DAY: "HELL0 W3E D"  (9 chu, conf TB 80.2%, infer 396ms, tot 798ms) ===
+[ 978.0s] [LINE] ink=4062 grp=11 n=11 "7ECJbAK7RLD" th=50
+[ 978.9s] [LINE] ink=8696 grp=10 n=10 "HELL0WORLD" th=50
+[ 978.9s] === DAY: "HELL0 WORLD"  (10 chu, conf TB 90.0%, infer 440ms, tot 848ms) ===
+[ 979.7s] [LINE] ink=7696 grp=9 n=9 "HELL0WORW" th=50
+[ 979.7s] === DAY: "HELL0 WORW"  (9 chu, conf TB 87.9%, infer 396ms, tot 803ms) ===
+[ 980.6s] [LINE] ink=8578 grp=10 n=10 "HELL0W0RLD" th=50
+[ 980.6s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 88.8%, infer 440ms, tot 848ms) ===
+[ 983.1s] [LINE] ink=4910 grp=9 n=9 "HELL0IIID" th=50
+[ 983.8s] [LINE] ink=1781 grp=6 n=6 "IEeU4I" th=50
+[ 984.7s] [LINE] ink=8308 grp=10 n=10 "HELL0W0RLD" th=50
+[ 986.9s] [LINE] ink=8497 grp=10 n=10 "HELLOW0RLD" th=50
+[ 987.8s] [LINE] ink=8266 grp=10 n=10 "HELL0W0RLD" th=50
+[ 988.5s] [LINE] ink=4543 grp=7 n=7 "HECgEID" th=50
+[ 989.4s] [LINE] ink=9234 grp=10 n=10 "HELL0W0RLD" th=50
+[ 990.4s] [LINE] ink=4497 grp=13 n=13 "11LI1PIIIJJd0" th=50
+[ 991.2s] [LINE] ink=9034 grp=10 n=10 "HELL0W0RLD" th=50
+[ 999.9s] [LINE] ink=4106 grp=10 n=10 "HEIL0NJ6LD" th=50
+[1000.8s] [LINE] ink=6264 grp=10 n=10 "HELL0W0RLD" th=50
+[1001.6s] [LINE] ink=7186 grp=10 n=10 "HELL0WORLD" th=50
+[1002.5s] [LINE] ink=6628 grp=10 n=10 "HELL0W0RLD" th=50
+[1004.2s] [LINE] ink=6977 grp=10 n=10 "HELLOW0RLD" th=50
+[1005.0s] [LINE] ink=7525 grp=10 n=10 "HELL0W0RLD" th=50
+[1007.6s] [LINE] ink=6870 grp=9 n=9 "HELL0W0RW" th=50
+[1008.5s] [LINE] ink=2702 grp=11 n=11 "ILI11AAYhD6" th=50
+[1009.3s] [LINE] ink=4262 grp=10 n=10 "HELL0W0RLD" th=50
+[1010.6s] [LINE] ink=347 n=0
+[1011.5s] [LINE] ink=2282 grp=12 n=12 "WIJQ1D11F1I0" th=50
+[1012.3s] [LINE] ink=3959 grp=10 n=10 "HELLOW0RLD" th=50
+[1012.4s] === DAY: "HELLO W0RLD"  (10 chu, conf TB 90.7%, infer 440ms, tot 841ms) ===
+[1013.2s] [LINE] ink=2345 grp=9 n=9 "I1ILdAnHU" th=50
+[1014.0s] [LINE] ink=4008 grp=11 n=11 "t1ELL01Ng66" th=50
+[1014.9s] [LINE] ink=7627 grp=10 n=10 "HELL0W0RLD" th=50
+[1014.9s] === DAY: "HELL0 W0RLD"  (10 chu, conf TB 91.9%, infer 440ms, tot 848ms) ===
+[1016.5s] [LINE] ink=7554 grp=10 n=10 "HELLOWORLD" th=50
+[1017.5s] [LINE] ink=2914 grp=14 n=14 "11111hhIIAVIIR" th=50
+[1017.6s] [BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=245.7/245.8/246.3ms pre=154.2/155.0/159.0ms inf=399.4/440.5/484.9ms tot=807.7/847.1/884.5ms (mean/p50/p95)
+[1017.6s] [MEM] up=1016s free_int=61464 min_int=57080 free_psram=5229344
+[1018.4s] [LINE] ink=7040 grp=10 n=10 "HELL0W0RLD" th=50

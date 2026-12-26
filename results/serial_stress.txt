@@ -1,0 +1,41 @@
+﻿I (43304) VISION: che do xu ly = 0 (viet tay)
+I (43304) VISION: nguong muc = 50
+I (43304) VISION: lat nganh dau vao truoc xu ly = 1
+I (43524) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (46474) VISION: Chay live tro lai.
+I (46604) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (50064) VISION: Chay live tro lai.
+I (50494) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (54554) VISION: Chay live tro lai.
+I (54694) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (58084) VISION: Chay live tro lai.
+I (58204) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (61594) VISION: Chay live tro lai.
+I (61744) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (65564) VISION: Chay live tro lai.
+I (65784) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (69444) VISION: Chay live tro lai.
+I (69944) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (73454) VISION: Chay live tro lai.
+I (73654) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (77304) VISION: Chay live tro lai.
+I (77394) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (81544) VISION: Chay live tro lai.
+I (81804) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (85684) VISION: Chay live tro lai.
+I (86034) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (89054) VISION: Chay live tro lai.
+I (89254) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (92604) VISION: Chay live tro lai.
+I (92804) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (95714) VISION: Chay live tro lai.
+I (95834) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (99694) VISION: Chay live tro lai.
+I (99834) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (103054) VISION: Chay live tro lai.
+I (103164) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (106444) VISION: Chay live tro lai.
+I (106874) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (110534) VISION: Chay live tro lai.
+I (111054) VISION: Yeu cau chup: se dong bang sau khung co chu on dinh.
+I (116034) VISION: Chay live tro lai.

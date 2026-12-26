@@ -31,6 +31,14 @@ img.live{width:100%;display:block}
 .chips{display:flex;gap:7px;margin-top:10px;overflow-x:auto;padding-bottom:2px}
 .chip{flex:0 0 auto;background:#111827;border:1px solid #1f2937;border-radius:9px;padding:5px 11px;font-weight:800}
 .chip.new{border-color:#34d399;color:#34d399}
+.pl.small{font-size:18px;min-width:0;max-width:46vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.line\boxed{margin-top:10px;background:#0f1b2f;border:1px solid #16324f;border-radius:12px;padding:10px 12px}
+.linehead{display:flex;justify-content:space-between;gap:10px;font-size:11px;color:#94a3b8;margin-bottom:4px}
+.linetext{font-size:30px;font-weight:800;color:#34d399;letter-spacing:2px;min-height:40px;word-break:break-all;line-height:1.25}
+.linetext.empty{font-size:15px;font-weight:600;color:#64748b;letter-spacing:0}
+.linebtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.tbtn.on{border-color:#34d399;color:#34d399}
+.tbtn.warn{border-color:#f59e0b;color:#f59e0b}
 .tools{display:flex;gap:8px;margin-top:10px}
 .tbtn{font:600 12px system-ui;color:#94a3b8;background:#111827;border:1px solid #1f2937;border-radius:9px;padding:6px 12px;cursor:pointer}
 .tbtn:hover{color:#38bdf8;border-color:#334155}
@@ -47,13 +55,24 @@ canvas{display:block;background:#0b1220;border-radius:8px;image-rendering:pixela
 
   <div class="vidwrap">
     <img class="live" id="view" alt="camera">
-    <div class="roi"><span>vùng ngắm 112×112 — đặt chữ vào đây</span></div>
+    <div class="roi" id="roi"><span id="roiLabel">vùng ngắm 112×112 — đặt chữ vào đây</span></div>
     <div class="pill">
       <div class="pl" id="pred">…</div>
       <div class="pinfo">
         <div class="bar"><i id="bar"></i></div>
         <div class="meta"><span id="conf">tin cay: —</span><span id="lat"></span></div>
       </div>
+    </div>
+  </div>
+
+  <div class="linebox">
+    <div class="linehead"><span>chuỗi nhận diện</span><span id="lineMeta">—</span></div>
+    <div class="linetext empty" id="lineText">chưa có chữ trong khung…</div>
+    <div class="linebtns">
+      <button class="tbtn" id="capBtn">📸 Nhận diện (chụp)</button>
+      <button class="tbtn" id="runBtn">▶ Live</button>
+      <button class="tbtn" id="clrBtn">🧹 Xóa</button>
+      <button class="tbtn" id="ocrBtn">↔ Chế độ: 1 dòng</button>
     </div>
   </div>
 
@@ -88,6 +107,7 @@ canvas{display:block;background:#0b1220;border-radius:8px;image-rendering:pixela
         <button class="tbtn" onclick="setMode(0)">✍ viết tay</button>
         <button class="tbtn" onclick="setMode(1)">🖨 in từ Word</button>
         <button class="tbtn" id="flipIn" onclick="toggleFlipIn()">↔ lật đầu vào</button>
+        <button class="tbtn" id="flipView" onclick="toggleFlipView()">↔ lật ảnh xem</button>
       </div>
       <div style="display:flex;gap:8px;align-items:center;margin-bottom:6px">
         <label style="font-size:10px;color:#94a3b8;width:72px">ngưỡng mực (ink)</label>
@@ -112,6 +132,7 @@ canvas{display:block;background:#0b1220;border-radius:8px;image-rendering:pixela
 const $=id=>document.getElementById(id);
 const view=$("view"),pred=$("pred"),bar=$("bar"),conf=$("conf"),lat=$("lat"),
       dot=$("dot"),stat=$("stat"),hist=$("hist"),dbg=$("dbg"),
+      lineText=$("lineText"),lineMeta=$("lineMeta"),
       cv=$("mini"),ctx=cv.getContext("2d");
 
 $("dbgBtn").onclick=()=>dbg.classList.toggle("hidden");
@@ -128,6 +149,7 @@ view.onerror=()=>{
 ctx.fillStyle="#0b1220";ctx.fillRect(0,0,140,140);
 
 let lastChar="";
+let ocrMode=0,frozen=false,cfgTick=0; // trạng thái từ /config (đặt TRƯỚC poll)
 const history=[];
 function pushChip(c){
   const i=history.indexOf(c);
@@ -152,19 +174,32 @@ async function poll(){
       }
     }
 
-    if(d.ok&&d.pred){
-      pred.textContent=d.pred;
+    if(d.ok&&(d.line||d.pred)){
+      const s=d.line?d.text:d.pred;
+      pred.textContent=s;
+      pred.classList.toggle("small",!!d.line);
       const c=Math.max(0,Math.min(100,d.conf));
       bar.style.width=c+"%";
       conf.textContent="tin cậy "+c.toFixed(1)+"%";
       lat.textContent="infer "+d.infer_ms+"ms";
-      if(d.pred!==lastChar){pushChip(d.pred);lastChar=d.pred;}
+      if(!d.line&&d.pred!==lastChar){pushChip(d.pred);lastChar=d.pred;}
+      lineText.textContent=s;
+      lineText.classList.remove("empty");
+      lineMeta.textContent=d.line
+        ? (d.n+" ký tự · conf TB "+c.toFixed(1)+"% · infer "+d.infer_ms+"ms")
+        : ("1 ký tự · conf "+c.toFixed(1)+"%");
     }else{
       pred.textContent="…";
+      pred.classList.remove("small");
       bar.style.width="0%";
       conf.textContent="chờ nét mực…";
       lat.textContent="";
+      lineText.textContent="chưa có chữ trong khung…";
+      lineText.classList.add("empty");
+      lineMeta.textContent="—";
     }
+    // định kỳ đồng bộ trạng thái /config (ocr, frozen)
+    if(++cfgTick>=10){cfgTick=0;loadConfig();}
   }catch(e){
     dot.classList.remove("on");
     stat.textContent="mất kết nối với chip";
@@ -211,6 +246,13 @@ async function loadConfig(){
     s_flip_in=d.hflip||0;
     thinSlider.value=d.thin_pct;
     thinVal.textContent=d.thin_pct;
+    // trạng thái chế độ 1 chữ/1 dòng + đóng băng (chụp)
+    ocrMode=d.ocr||0;
+    frozen=!!d.frozen;
+    $("ocrBtn").textContent=ocrMode===1?"↔ Chế độ: 1 dòng":"↔ Chế độ: 1 chữ";
+    $("capBtn").classList.toggle("on",frozen);
+    $("runBtn").classList.toggle("warn",frozen);
+    updateRoi();
     // highlight nút mode + trạng thái lật đầu vào
     document.querySelectorAll('.dbgcard button.tbtn').forEach(b=>{
       if(b.id==='flipIn'){
@@ -218,6 +260,7 @@ async function loadConfig(){
         b.textContent = d.hflip===1 ? '↔ lật đầu vào: BẬT' : '↔ lật đầu vào';
         return;
       }
+      if(b.id==='flipView') return; // trạng thái local (lật ảnh xem) - giữ nguyên
       b.classList.remove('new');
       if((d.mode===0 && b.textContent.includes('viết tay')) ||
          (d.mode===1 && b.textContent.includes('từ Word'))) b.classList.add('new');
@@ -225,12 +268,54 @@ async function loadConfig(){
   }catch(e){}
 }
 let s_flip_in=0;
+
+// ===== Lật ảnh camera CHỈ khi xem (CSS, KHÔNG ảnh hưởng model) =====
+// Mặc định BẬT: ảnh camera trên web bị lật ngang (viết "d" hiện "b") ->
+// bấm nút này để sửa; trạng thái giữ qua localStorage.
+let s_flip_view = localStorage.getItem("flipView") !== "0";
+function applyFlipView(){
+  view.style.transform = s_flip_view ? "scaleX(-1)" : "none";
+  const b=$("flipView");
+  b.classList.toggle("new", s_flip_view);
+  b.textContent = s_flip_view ? "↔ lật ảnh xem: BẬT" : "↔ lật ảnh xem";
+}
+function toggleFlipView(){
+  s_flip_view=!s_flip_view;
+  localStorage.setItem("flipView", s_flip_view?"1":"0");
+  applyFlipView();
+}
+applyFlipView();
+
+// Đổi overlay khung nét đứt theo chế độ (LƯU í: khớp LINE_ROI_* trong config.h)
+function updateRoi(){
+  const roi=$("roi"),lab=$("roiLabel");
+  if(ocrMode===1){
+    // LINE_ROI: x=8 y=84 w=304 h=72 trên khung 320x240
+    roi.style.left=(8/320*100)+"%";
+    roi.style.top=(84/240*100)+"%";
+    roi.style.width=(304/320*100)+"%";
+    roi.style.height=(72/240*100)+"%";
+    lab.textContent="dải dòng chữ 304×72 — viết 1 dòng vào đây";
+  }else{
+    roi.style.left="32.5%";
+    roi.style.top="26.66%";
+    roi.style.width="35%";
+    roi.style.height="46.66%";
+    lab.textContent="vùng ngắm 112×112 — đặt chữ vào đây";
+  }
+}
+
 function toggleFlipIn(){
   fetch("/config?hflip="+(s_flip_in?0:1)).then(()=>loadConfig());
 }
 function setMode(m){
   fetch("/config?mode="+m).then(()=>loadConfig());
 }
+// nút dòng chữ: chụp / live / xóa / chuyển chế độ
+$("capBtn").onclick=()=>fetch("/config?capture=1").then(()=>loadConfig());
+$("runBtn").onclick=()=>fetch("/config?run=1").then(()=>loadConfig());
+$("clrBtn").onclick=()=>fetch("/config?clear=1").then(()=>loadConfig());
+$("ocrBtn").onclick=()=>fetch("/config?ocr="+(ocrMode===1?0:1)).then(()=>loadConfig());
 inkSlider.oninput=()=>{
   inkVal.textContent=inkSlider.value;
   fetch("/config?ink="+inkSlider.value);

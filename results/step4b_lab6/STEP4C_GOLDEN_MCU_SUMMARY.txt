@@ -1,0 +1,25 @@
+
+=== 1. RUNTIME CONTRACT & HEAP REPORT (v15 - char_M_ft tren ESP32-S3) ===
+  Input quant  : scale=0.0039215689, zp=-128
+  Output quant : scale=0.0039062500, zp=-128
+  Tensor Arena : reserved=96.0 KB | used=44.4 KB (45436 B)
+  Internal SRAM: free=64.9 KB (66460 B) | largest_free_block=31.0 KB (31744 B) | min_free=60.1 KB (61560 B)
+  Octal PSRAM  : free=4.99 MB (5229236 B) | largest_free_block=4.88 MB (5111808 B)
+
+=== 2. GOLDEN TEST: ESP32-S3 MCU (TFLM + ESP-NN) vs TFLite HOST INT8 (n=10) ===
+  MCU vs Host INT8 : MaxAbs=0.003906 | MAE=0.000008 | RMSE=0.000180 | MaxRawLSB=1
+  Top-1 Agreement  : 100.00% (10/10)
+  Acc tren 10 mau  : Host=90.0% | MCU=90.0%
+
+   # | EMNIST_ID | True |      Host_Pred |       MCU_Pred |   MaxAbs | LSB | Time ms
+  ------------------------------------------------------------------------------
+   0 |         0 |  'g' | 'g' ( 91.8%) | 'g' ( 91.8%) |  0.00000 |   0 |   44.10
+   1 |       100 |  'N' | 'N' ( 73.8%) | 'N' ( 73.8%) |  0.00000 |   0 |   45.14
+   2 |       500 |  'D' | 'D' ( 99.6%) | 'D' ( 99.6%) |  0.00000 |   0 |   44.64
+   3 |      1000 |  'K' | 'K' ( 99.6%) | 'K' ( 99.6%) |  0.00000 |   0 |   44.95
+   4 |      2500 |  '7' | '7' ( 99.6%) | '7' ( 99.6%) |  0.00391 |   1 |   46.84
+   5 |      4000 |  'd' | 'd' ( 99.6%) | 'd' ( 99.6%) |  0.00000 |   0 |   44.79
+   6 |      6000 |  'e' | 'e' ( 99.6%) | 'e' ( 99.6%) |  0.00000 |   0 |   44.93
+   7 |      8000 |  'K' | 'K' ( 99.6%) | 'K' ( 99.6%) |  0.00000 |   0 |   44.97
+   8 |     10000 |  'L' | '1' ( 45.3%) | '1' ( 45.3%) |  0.00000 |   0 |   45.06
+   9 |     15000 |  'A' | 'A' ( 99.6%) | 'A' ( 99.6%) |  0.00000 |   0 |   44.00

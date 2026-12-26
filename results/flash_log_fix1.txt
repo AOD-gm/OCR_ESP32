@@ -1,0 +1,107 @@
+Activating ESP-IDF 5.5
+Setting IDF_PATH to 'D:\02_CongCu_MoiTruong\Embedded\Espressif\frameworks\esp-idf-v5.5.6'.
+* Checking python version ... 3.11.2
+* Checking python dependencies ... OK
+* Deactivating the current ESP-IDF environment (if any) ... OK
+* Establishing a new ESP-IDF environment ... OK
+* Identifying shell ... cmd.exe
+* Detecting outdated tools in system ... Found tools that are not used by active ESP-IDF version.
+For removing old versions of idf-driver, idf-python-wheels use command 'python.exe D:\02_CongCu_MoiTruong\Embedded\Espressif\frameworks\esp-idf-v5.5.6\tools\idf_tools.py uninstall'
+To free up even more space, remove installation packages of those tools.
+Use option python.exe D:\02_CongCu_MoiTruong\Embedded\Espressif\frameworks\esp-idf-v5.5.6\tools\idf_tools.py uninstall --remove-archives.
+Executing action: flash
+Running ninja in directory D:\01_HocTap_NghienCuu\01_DaiHoc\DoAn_MonHoc\CE340\TinyML_Handwriting\OCR_ESP32-main\build
+Executing "ninja flash"...
+[1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\01_HocTap_NghienCuu\01_DaiHoc\DoAn_MonHoc\CE340\TinyML_Handwriting\OCR_ESP32-main\build\esp-idf\esptool_py && D:\02_CongCu_MoiTruong\Embedded\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/02_CongCu_MoiTruong/Embedded/Espressif/frameworks/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 partition --type app D:/01_HocTap_NghienCuu/01_DaiHoc/DoAn_MonHoc/CE340/TinyML_Handwriting/OCR_ESP32-main/build/partition_table/partition-table.bin D:/01_HocTap_NghienCuu/01_DaiHoc/DoAn_MonHoc/CE340/TinyML_Handwriting/OCR_ESP32-main/build/emnist_esp32s3.bin"
+emnist_esp32s3.bin binary size 0x120fd0 bytes. Smallest app partition is 0x400000 bytes. 0x2df030 bytes (72%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\01_HocTap_NghienCuu\01_DaiHoc\DoAn_MonHoc\CE340\TinyML_Handwriting\OCR_ESP32-main\build\bootloader\esp-idf\esptool_py && D:\02_CongCu_MoiTruong\Embedded\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/02_CongCu_MoiTruong/Embedded/Espressif/frameworks/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 D:/01_HocTap_NghienCuu/01_DaiHoc/DoAn_MonHoc/CE340/TinyML_Handwriting/OCR_ESP32-main/build/bootloader/bootloader.bin"
+Bootloader binary size 0x4ff0 bytes. 0x3010 bytes (38%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\02_CongCu_MoiTruong\Embedded\Espressif\frameworks\esp-idf-v5.5.6\components\esptool_py && D:\02_CongCu_MoiTruong\Embedded\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=D:/02_CongCu_MoiTruong/Embedded/Espressif/frameworks/esp-idf-v5.5.6 -D SERIAL_TOOL=D:/02_CongCu_MoiTruong/Embedded/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;;D:/02_CongCu_MoiTruong/Embedded/Espressif/frameworks/esp-idf-v5.5.6/components/esptool_py/esptool/esptool.py;--chip;esp32s3 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=D:/01_HocTap_NghienCuu/01_DaiHoc/DoAn_MonHoc/CE340/TinyML_Handwriting/OCR_ESP32-main/build -P D:/02_CongCu_MoiTruong/Embedded/Espressif/frameworks/esp-idf-v5.5.6/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32s3 -p COM5 -b 921600 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader/bootloader.bin 0x20000 emnist_esp32s3.bin 0x8000 partition_table/partition-table.bin 0xf000 ota_data_initial.bin
+esptool.py v4.12.0
+Serial port COM5
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 14:c1:9f:3b:5c:f8
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 921600
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Flash will be erased from 0x00020000 to 0x00140fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x0000f000 to 0x00010fff...
+SHA digest in image updated
+Compressed 20464 bytes to 13211...
+Writing at 0x00000000... (100 %)
+Wrote 20464 bytes (13211 compressed) at 0x00000000 in 0.3 seconds (effective 532.8 kbit/s)...
+Hash of data verified.
+Compressed 1183696 bytes to 754298...
+Writing at 0x00020000... (2 %)
+Writing at 0x0002c574... (4 %)
+Writing at 0x00038023... (6 %)
+Writing at 0x0003d05e... (8 %)
+Writing at 0x00042598... (10 %)
+Writing at 0x00047ad7... (12 %)
+Writing at 0x0004d04d... (14 %)
+Writing at 0x0005239d... (17 %)
+Writing at 0x0005a295... (19 %)
+Writing at 0x0006286d... (21 %)
+Writing at 0x0006d4c8... (23 %)
+Writing at 0x00073945... (25 %)
+Writing at 0x00079ba0... (27 %)
+Writing at 0x0007fca3... (29 %)
+Writing at 0x0008536f... (31 %)
+Writing at 0x0008aa99... (34 %)
+Writing at 0x0008fc99... (36 %)
+Writing at 0x00094cb3... (38 %)
+Writing at 0x0009ad9d... (40 %)
+Writing at 0x000a2f5c... (42 %)
+Writing at 0x000a967e... (44 %)
+Writing at 0x000af670... (46 %)
+Writing at 0x000b55ec... (48 %)
+Writing at 0x000bb295... (51 %)
+Writing at 0x000c0768... (53 %)
+Writing at 0x000c590d... (55 %)
+Writing at 0x000cafce... (57 %)
+Writing at 0x000d06f6... (59 %)
+Writing at 0x000d5a4f... (61 %)
+Writing at 0x000dadde... (63 %)
+Writing at 0x000e02f3... (65 %)
+Writing at 0x000e61e0... (68 %)
+Writing at 0x000ebb1a... (70 %)
+Writing at 0x000f1733... (72 %)
+Writing at 0x000f737f... (74 %)
+Writing at 0x000fcdc9... (76 %)
+Writing at 0x001029ba... (78 %)
+Writing at 0x001086dc... (80 %)
+Writing at 0x0010e9e3... (82 %)
+Writing at 0x001140e4... (85 %)
+Writing at 0x0011a5ae... (87 %)
+Writing at 0x00122dbe... (89 %)
+Writing at 0x00128c01... (91 %)
+Writing at 0x0012ee27... (93 %)
+Writing at 0x001351f8... (95 %)
+Writing at 0x0013b065... (97 %)
+Writing at 0x00140c9a... (100 %)
+Wrote 1183696 bytes (754298 compressed) at 0x00020000 in 9.9 seconds (effective 952.0 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 128...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (128 compressed) at 0x00008000 in 0.0 seconds (effective 907.2 kbit/s)...
+Hash of data verified.
+Compressed 8192 bytes to 31...
+Writing at 0x0000f000... (100 %)
+Wrote 8192 bytes (31 compressed) at 0x0000f000 in 0.0 seconds (effective 1866.9 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+Done
