@@ -1,0 +1,369 @@
+{
+  "char": {
+    "S": {
+      "params": 103551,
+      "macs": 1998976,
+      "int8_bytes": 115768,
+      "train_seconds": 264.1,
+      "float_test_norm": 0.8951063829787234,
+      "float_test_camstyle": 0.8805851063829787,
+      "float_test_raw_upright": 0.878031914893617,
+      "int8_test_norm": 0.8940957446808511,
+      "int8_test_camstyle": 0.8797340425531915,
+      "drop_pp_norm": 0.10106382978722905,
+      "best_val_acc": 0.8890070915222168,
+      "input_quant": [
+        0.003921568859368563,
+        -128
+      ],
+      "output_quant": [
+        0.00390625,
+        -128
+      ],
+      "ops": [
+        "CONV_2D",
+        "FULLY_CONNECTED",
+        "MAX_POOL_2D",
+        "RESHAPE",
+        "SOFTMAX"
+      ],
+      "worst_classes_int8": [
+        [
+          "L",
+          0.2775
+        ],
+        [
+          "q",
+          0.515
+        ],
+        [
+          "O",
+          0.5725
+        ],
+        [
+          "F",
+          0.5925
+        ],
+        [
+          "I",
+          0.6075
+        ],
+        [
+          "g",
+          0.6625
+        ],
+        [
+          "f",
+          0.7325
+        ],
+        [
+          "0",
+          0.79
+        ]
+      ]
+    },
+    "M": {
+      "params": 198695,
+      "macs": 4379360,
+      "int8_bytes": 213152,
+      "train_seconds": 262.7,
+      "float_test_norm": 0.8972872340425532,
+      "float_test_camstyle": 0.8854255319148936,
+      "float_test_raw_upright": 0.8805851063829787,
+      "int8_test_norm": 0.895531914893617,
+      "int8_test_camstyle": 0.8836702127659575,
+      "drop_pp_norm": 0.17553191489361186,
+      "best_val_acc": 0.8934397101402283,
+      "input_quant": [
+        0.003921568859368563,
+        -128
+      ],
+      "output_quant": [
+        0.00390625,
+        -128
+      ],
+      "ops": [
+        "CONV_2D",
+        "FULLY_CONNECTED",
+        "MAX_POOL_2D",
+        "RESHAPE",
+        "SOFTMAX"
+      ],
+      "worst_classes_int8": [
+        [
+          "L",
+          0.3175
+        ],
+        [
+          "O",
+          0.5375
+        ],
+        [
+          "q",
+          0.575
+        ],
+        [
+          "F",
+          0.5975
+        ],
+        [
+          "I",
+          0.6125
+        ],
+        [
+          "f",
+          0.695
+        ],
+        [
+          "g",
+          0.6975
+        ],
+        [
+          "0",
+          0.805
+        ]
+      ]
+    },
+    "L": {
+      "params": 208591,
+      "macs": 7566240,
+      "int8_bytes": 222664,
+      "train_seconds": 265.5,
+      "float_test_norm": 0.896595744680851,
+      "float_test_camstyle": 0.8840425531914894,
+      "float_test_raw_upright": 0.8782978723404256,
+      "int8_test_norm": 0.8953723404255319,
+      "int8_test_camstyle": 0.8810106382978723,
+      "drop_pp_norm": 0.12234042553190827,
+      "best_val_acc": 0.8933510780334473,
+      "input_quant": [
+        0.003921568859368563,
+        -128
+      ],
+      "output_quant": [
+        0.00390625,
+        -128
+      ],
+      "ops": [
+        "CONV_2D",
+        "FULLY_CONNECTED",
+        "MAX_POOL_2D",
+        "RESHAPE",
+        "SOFTMAX"
+      ],
+      "worst_classes_int8": [
+        [
+          "L",
+          0.2825
+        ],
+        [
+          "O",
+          0.5
+        ],
+        [
+          "q",
+          0.5225
+        ],
+        [
+          "f",
+          0.6375
+        ],
+        [
+          "I",
+          0.6475
+        ],
+        [
+          "g",
+          0.6725
+        ],
+        [
+          "F",
+          0.705
+        ],
+        [
+          "0",
+          0.815
+        ]
+      ]
+    },
+    "XL": {
+      "params": 246991,
+      "macs": 7604608,
+      "int8_bytes": 261944,
+      "int8_test_norm": 0.9007446808510639,
+      "int8_test_camstyle": 0.8861702127659574,
+      "torch_keras_max_diff": 0.00020676851272583008,
+      "ops": [
+        "CONV_2D",
+        "FULLY_CONNECTED",
+        "MAX_POOL_2D",
+        "RESHAPE",
+        "SOFTMAX"
+      ],
+      "input_quant": [
+        0.003921568859368563,
+        -128
+      ],
+      "output_quant": [
+        0.00390625,
+        -128
+      ]
+    }
+  },
+  "config": {
+    "npz": "/content/ce340/emnist_balanced.npz",
+    "out": "/content/drive/MyDrive/CE340/out",
+    "seed": 340,
+    "part": "all",
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ],
+    "char_size": 22,
+    "aug_copies": 4,
+    "epochs_char": 30,
+    "epochs_ctc": 40,
+    "batch": 256,
+    "batch_ctc": 128,
+    "lr": 0.002,
+    "lr_ctc": 0.0015,
+    "lines_train": 100000,
+    "lines_val": 4000,
+    "lines_test": 4000,
+    "lines_eval_int8": 2000,
+    "workers": 12,
+    "quick": false,
+    "tf": "2.22.0",
+    "keras": "?",
+    "numpy": "2.4.6",
+    "cv2": "4.10.0",
+    "python": "3.13.18",
+    "gpu": [
+      "/physical_device:GPU:0"
+    ],
+    "orientation": "upright (= raw_npz.T)",
+    "input_int8": "u8 - 128",
+    "classes": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabdefghnqrt"
+  },
+  "line_ctc": {
+    "trainer": "pytorch_cuda_fast",
+    "params": 158561,
+    "macs": 31862784,
+    "int8_bytes": 175744,
+    "train_seconds": 233.6,
+    "best_val_loss": 0.47746311500668526,
+    "torch_keras_max_diff": 28.614219665527344,
+    "float": {
+      "cer": 0.1760940319918555,
+      "line_acc": 0.2,
+      "by_length": {
+        "1-8": {
+          "cer": 0.13061158100195186,
+          "line_acc": 0.5289672544080605,
+          "n": 1191
+        },
+        "9-16": {
+          "cer": 0.1554169723648814,
+          "line_acc": 0.12173913043478261,
+          "n": 1150
+        },
+        "17-24": {
+          "cer": 0.17902525956919263,
+          "line_acc": 0.024346257889990983,
+          "n": 1109
+        },
+        "25-32": {
+          "cer": 0.20892630049052263,
+          "line_acc": 0.005454545454545455,
+          "n": 550
+        }
+      }
+    },
+    "int8": {
+      "cer": 0.17672998643147897,
+      "line_acc": 0.1905,
+      "by_length": {
+        "1-8": {
+          "cer": 0.14209115281501342,
+          "line_acc": 0.5025641025641026,
+          "n": 585
+        },
+        "9-16": {
+          "cer": 0.15287466923261966,
+          "line_acc": 0.12864493996569468,
+          "n": 583
+        },
+        "17-24": {
+          "cer": 0.18149786340805157,
+          "line_acc": 0.015734265734265736,
+          "n": 572
+        },
+        "25-32": {
+          "cer": 0.2072904633551534,
+          "line_acc": 0.011538461538461539,
+          "n": 260
+        }
+      }
+    },
+    "n_eval_int8": 2000,
+    "input_quant": [
+      0.003921568859368563,
+      -128
+    ],
+    "output_quant": [
+      0.5528445839881897,
+      -9
+    ],
+    "ops": [
+      "CONV_2D",
+      "MAX_POOL_2D",
+      "PAD"
+    ],
+    "input_shape": [
+      32,
+      512
+    ],
+    "t_steps": 128,
+    "blank_idx": 48,
+    "space_idx": 47
+  },
+  "line_ctc_v2": {
+    "params": 214533,
+    "macs": 44333056,
+    "int8_bytes": 233848,
+    "best_val_loss": 0.5876346379518509,
+    "torch_keras_max_diff": 0.03899383544921875,
+    "int8": {
+      "cer": 0.20712277413308341,
+      "line_acc": 0.162,
+      "by_length": {
+        "1-8": {
+          "cer": 0.18407248450166905,
+          "line_acc": 0.44364508393285373,
+          "n": 417
+        },
+        "9-16": {
+          "cer": 0.17903858731196862,
+          "line_acc": 0.10884353741496598,
+          "n": 441
+        },
+        "17-24": {
+          "cer": 0.2114956486541186,
+          "line_acc": 0.023474178403755867,
+          "n": 426
+        },
+        "25-32": {
+          "cer": 0.23456407074154514,
+          "line_acc": 0.0,
+          "n": 216
+        }
+      }
+    },
+    "ops": [
+      "CONV_2D",
+      "MAX_POOL_2D",
+      "PAD"
+    ]
+  }
+}

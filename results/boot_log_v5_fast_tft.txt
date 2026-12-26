@@ -1,0 +1,99 @@
+﻿[LINE] ink=374 grp=2 n=2 "3B" th=50
+[LINE] ink=365 grp=2 n=2 "JB" th=50
+[LINE] ink=463 grp=2 n=2 "tB" th=50
+[LINE] ink=468 grp=2 n=2 "fB" th=50
+[LINE] ink=477 grp=2 n=2 "EB" th=50
+[LINE] ink=446 grp=2 n=2 "eB" th=50
+[LINE] ink=477 grp=2 n=2 "BB" th=50
+[LINE] ink=418 grp=2 n=2 "3B" th=50
+[LINE] ink=396 grp=3 n=3 "b7B" th=50
+[LINE] ink=264 grp=2 n=2 "Zg" th=50
+[LINE] ink=425 grp=2 n=2 "Iq" th=50
+[LINE] ink=341 grp=3 n=3 "7ff" th=50
+[LINE] ink=555 grp=2 n=2 "YB" th=50
+[LINE] ink=636 grp=2 n=2 "3B" th=50
+[LINE] ink=663 grp=2 n=2 "aB" th=50
+[LINE] ink=607 grp=2 n=2 "fB" th=50
+[LINE] ink=577 grp=2 n=2 "DB" th=50
+[LINE] ink=611 grp=2 n=2 "gB" th=50
+[LINE] ink=590 grp=2 n=2 "aB" th=50
+[LINE] ink=555 grp=2 n=2 "BB" th=50
+[LINE] ink=606 grp=2 n=2 "RB" th=50
+[LINE] ink=561 grp=2 n=2 "BB" th=50
+[LINE] ink=720 grp=2 n=2 "eB" th=50
+[LINE] ink=702 grp=2 n=2 "gg" th=50
+[LINE] ink=639 grp=2 n=2 "YG" th=50
+[LINE] ink=783 grp=2 n=2 "YB" th=50
+=== DAY: "Y B"  (2 chu, conf TB 97.5%, infer 88ms) ===
+[LINE] ink=76 n=0
+[LINE] ink=0 n=0
+[LINE] ink=0 n=0
+[LINE] ink=70 n=0
+[LINE] ink=82 n=0
+[LINE] ink=77 n=0
+[LINE] ink=90 n=0
+[LINE] ink=160 grp=1 n=1 "n" th=50
+[LINE] ink=216 grp=1 n=1 "g" th=50
+[LINE] ink=430 grp=1 n=1 "Q" th=50
+[LINE] ink=510 grp=1 n=1 "g" th=50
+=== DAY: "g"  (1 chu, conf TB 66.8%, infer 44ms) ===
+[LINE] ink=581 grp=1 n=1 "8" th=50
+[LINE] ink=682 grp=1 n=1 "g" th=50
+[LINE] ink=555 grp=1 n=1 "d" th=50
+[LINE] ink=581 grp=2 n=2 "W7" th=50
+[LINE] ink=441 grp=1 n=1 "d" th=50
+=== DAY: "d"  (1 chu, conf TB 96.5%, infer 44ms) ===
+[LINE] ink=519 grp=2 n=2 "37" th=50
+[LINE] ink=620 grp=2 n=2 "J8" th=50
+[LINE] ink=605 grp=3 n=3 "38J" th=50
+[LINE] ink=648 grp=3 n=3 "g8S" th=50
+[BENCH n=100 mode=LINE] cap=0.2/0.2/0.2ms dec=64.1/63.5/67.2ms pre=66.1/64.6/74.6ms inf=84.8/88.2/176.5ms tot=217.3/218.0/307.5ms (mean/p50/p95)
+[LINE] ink=710 grp=3 n=3 "38S" th=50
+[LINE] ink=694 grp=3 n=3 "F8S" th=50
+[LINE] ink=687 grp=3 n=3 "38S" th=50
+[LINE] ink=631 grp=3 n=3 "J8S" th=50
+[LINE] ink=683 grp=3 n=3 "g8S" th=50
+=== DAY: "g 8 S"  (3 chu, conf TB 62.4%, infer 44ms) ===
+[LINE] ink=662 grp=3 n=3 "F8S" th=50
+[LINE] ink=649 grp=3 n=3 "g8S" th=50
+[LINE] ink=696 grp=3 n=3 "385" th=50
+[LINE] ink=693 grp=3 n=3 "38S" th=50
+[LINE] ink=644 grp=2 n=2 "2F" th=50
+[LINE] ink=747 grp=2 n=2 "8f" th=50
+[LINE] ink=676 grp=2 n=2 "Ef" th=50
+[LINE] ink=688 grp=2 n=2 "Et" th=50
+[LINE] ink=695 grp=2 n=2 "H8" th=50
+[LINE] ink=672 grp=2 n=2 "C8" th=50
+[LINE] ink=506 grp=2 n=2 "2F" th=50
+[LINE] ink=110 n=0
+[LINE] ink=45 n=0
+[LINE] ink=372 grp=4 n=4 "33Be" th=50
+[LINE] ink=163 grp=2 n=2 "G2" th=50
+[LINE] ink=261 grp=3 n=3 "fJ4" th=50
+[LINE] ink=183 grp=4 n=4 "fPIf" th=50
+[LINE] ink=152 grp=3 n=3 "3AF" th=50
+[LINE] ink=613 grp=3 n=3 "IMA" th=50
+[LINE] ink=657 grp=2 n=2 "AA" th=50
+[LINE] ink=709 grp=4 n=4 "Z3HM" th=50
+[LINE] ink=664 grp=3 n=3 "UAA" th=50
+[LINE] ink=614 grp=3 n=3 "ZAA" th=50
+[LINE] ink=641 grp=4 n=4 "E2AA" th=50
+[LINE] ink=613 grp=4 n=4 "MUAA" th=50
+[LINE] ink=607 grp=4 n=4 "ZJAA" th=50
+[LINE] ink=642 grp=4 n=4 "AHAA" th=50
+[LINE] ink=598 grp=4 n=4 "JUAA" th=50
+[LINE] ink=648 grp=4 n=4 "M4AA" th=50
+[LINE] ink=644 grp=4 n=4 "2ZAA" th=50
+[LINE] ink=639 grp=4 n=4 "aHAA" th=50
+[LINE] ink=657 grp=3 n=3 "4AA" th=50
+[LINE] ink=654 grp=3 n=3 "HAA" th=50
+[LINE] ink=630 grp=3 n=3 "UAA" th=50
+[LINE] ink=624 grp=3 n=3 "YAA" th=50
+[LINE] ink=617 grp=3 n=3 "JAA" th=50
+[LINE] ink=587 grp=4 n=4 "qFAA" th=50
+[LINE] ink=641 grp=4 n=4 "J4AA" th=50
+[LINE] ink=627 grp=3 n=3 "YAA" th=50
+[LINE] ink=611 grp=3 n=3 "gAA" th=50
+[LINE] ink=654 grp=3 n=3 "4AA" th=50
+[LINE] ink=674 grp=3 n=3 "YAA" th=50
+[LINE] ink=691 grp=3 n=3 "4AA" th=50

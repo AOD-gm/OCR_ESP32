@@ -1,0 +1,9 @@
+﻿[LINE] ink=650 grp=3 n=3 "7JA" th=50
+[LINE] ink=675 grp=3 n=3 "72A" th=50
+[LINE] ink=577 grp=4 n=4 "7IJA" th=50
+[LINE] ink=572 grp=4 n=4 "7I7A" th=50
+[LINE] ink=634 grp=3 n=3 "7gA" th=50
+[LINE] ink=663 grp=3 n=3 "7aA" th=50
+[LINE] ink=685 grp=3 n=3 "7gA" th=50
+[LINE] ink=669 grp=3 n=3 "7JA" th=50
+[LINE] ink=674 grp=3 n=3 "72A" th=50

@@ -1,0 +1,42 @@
+{
+  "model": "BaoCao_GiuaKy_Nhom1\\SoLieu_KyThuat\\emnist_model.tflite",
+  "model_bytes": 117592,
+  "results": [
+    {
+      "transform": "rot270_flipH",
+      "accuracy": 0.869095744680851
+    },
+    {
+      "transform": "rot270",
+      "accuracy": 0.25207446808510636
+    },
+    {
+      "transform": "rot90",
+      "accuracy": 0.20186170212765958
+    },
+    {
+      "transform": "rot90_flipH",
+      "accuracy": 0.18409574468085108
+    },
+    {
+      "transform": "rot0",
+      "accuracy": 0.10904255319148937
+    },
+    {
+      "transform": "rot180",
+      "accuracy": 0.07760638297872341
+    },
+    {
+      "transform": "rot180_flipH",
+      "accuracy": 0.06638297872340425
+    },
+    {
+      "transform": "rot0_flipH",
+      "accuracy": 0.06388297872340426
+    }
+  ],
+  "best": {
+    "transform": "rot270_flipH",
+    "accuracy": 0.869095744680851
+  }
+}

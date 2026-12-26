@@ -1,0 +1,147 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10d0
+load:0x403c8700,len:0xc88
+load:0x403cb700,len:0x2dcc
+entry 0x403c8900
+I (24) boot: ESP-IDF v5.5.6-dirty 2nd stage bootloader
+I (25) boot: compile time Dec 21 2026 12:24:24
+I (25) boot: chip revision: v0.2
+I (25) boot.esp32s3: Boot SPI Speed : 80MHz
+I (29) boot.esp32s3: SPI Mode       : DIO
+I (33) boot.esp32s3: SPI Flash Size : 16MB
+I (37) boot: Partition Table:
+I (39) boot: ## Label            Usage          Type ST Offset   Length
+I (46) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (52) boot:  1 otadata          OTA data         01 00 0000f000 00002000
+I (59) boot:  2 app0             OTA app          00 10 00020000 00400000
+I (65) boot:  3 app1             OTA app          00 11 00420000 00400000
+I (72) boot:  4 storage          Unknown data     01 82 00820000 00600000
+I (79) esp_image: segment 0: paddr=00020020 vaddr=3c0c0020 size=554b8h (349368) map
+I (148) esp_image: segment 1: paddr=000754e0 vaddr=3fc9bf00 size=06da4h ( 28068) load
+I (154) esp_image: segment 2: paddr=0007c28c vaddr=40374000 size=03d8ch ( 15756) load
+I (158) esp_image: segment 3: paddr=00080020 vaddr=42000020 size=b7288h (750216) map
+I (294) esp_image: segment 4: paddr=001372b0 vaddr=40377d8c size=14134h ( 82228) load
+I (313) esp_image: segment 5: paddr=0014b3ec vaddr=50000000 size=00020h (    32) load
+I (323) boot: Loaded app from partition at offset 0x20000
+I (329) octal_psram: vendor id    : 0x0d (AP)
+I (329) octal_psram: dev id       : 0x02 (generation 3)
+I (329) octal_psram: density      : 0x03 (64 Mbit)
+I (331) octal_psram: good-die     : 0x01 (Pass)
+I (336) octal_psram: Latency      : 0x01 (Fixed)
+I (340) octal_psram: VCC          : 0x01 (3V)
+I (344) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (349) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (354) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (358) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (364) octal_psram: DriveStrength: 0x00 (1/1)
+I (368) MSPI Timing: Enter psram timing tuning
+I (373) esp_psram: Found 8MB PSRAM device
+I (376) esp_psram: Speed: 80MHz
+I (379) cpu_start: Multicore app
+I (795) esp_psram: SPI SRAM memory test OK
+I (803) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (804) cpu_start: Pro cpu start user code
+I (804) cpu_start: cpu freq: 240000000 Hz
+I (805) app_init: Application information:
+I (809) app_init: Project name:     emnist_esp32s3
+I (814) app_init: App version:      1
+I (817) app_init: Compile time:     Dec 21 2026 12:27:19
+I (822) app_init: ELF file SHA256:  dd06e07d8...
+I (826) app_init: ESP-IDF:          v5.5.6-dirty
+I (831) efuse_init: Min chip rev:     v0.0
+I (835) efuse_init: Max chip rev:     v0.99 
+I (839) efuse_init: Chip rev:         v0.2
+I (842) heap_init: Initializing. RAM available for dynamic allocation:
+I (849) heap_init: At 3FCC3D08 len 00025A08 (150 KiB): RAM
+I (854) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (859) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (864) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (870) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (877) spi_flash: detected chip: boya
+I (879) spi_flash: flash io: dio
+I (883) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (889) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (896) main_task: Started on CPU0
+I (916) main_task: Calling app_main()
+I (916) APP: === EMNIST OCR - ESP32-S3 (TinyML) ===
+I (916) APP: [boot] free internal=196092 total=8582248
+I (936) pp: pp rom version: e7ae62f
+I (936) net80211: net80211 rom version: e7ae62f
+I (946) wifi:wifi driver task: 3fceeb38, prio:23, stack:6656, core=0
+I (946) wifi:wifi firmware version: c6dceae
+I (946) wifi:wifi certification version: v7.0
+I (946) wifi:config NVS flash: enabled
+I (946) wifi:config nano formatting: disabled
+I (956) wifi:Init data frame dynamic rx buffer num: 32
+I (956) wifi:Init static rx mgmt buffer num: 5
+I (966) wifi:Init management short buffer num: 32
+I (966) wifi:Init static tx buffer num: 16
+I (966) wifi:Init tx cache buffer num: 32
+I (976) wifi:Init static tx FG buffer num: 2
+I (976) wifi:Init static rx buffer size: 1600
+I (986) wifi:Init static rx buffer num: 10
+I (986) wifi:Init dynamic rx buffer num: 32
+I (986) wifi_init: rx ba win: 6
+I (996) wifi_init: accept mbox: 6
+I (996) wifi_init: tcpip mbox: 32
+I (996) wifi_init: udp mbox: 6
+I (1006) wifi_init: tcp mbox: 6
+I (1006) wifi_init: tcp tx win: 5760
+I (1006) wifi_init: tcp rx win: 5760
+I (1006) wifi_init: tcp mss: 1440
+I (1016) wifi_init: WiFi/LWIP prefer SPIRAM
+I (1016) wifi_init: WiFi IRAM OP enabled
+I (1026) wifi_init: WiFi RX IRAM OP enabled
+I (1026) wifi:Set ps type: 0, coexist: 0
+
+I (1026) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (1086) wifi:mode : sta (14:c1:9f:3b:5c:f8)
+I (1086) wifi:enable tsf
+I (1086) WIFI: Dang ket noi WiFi 'Shiori Coffee' ...
+W (6086) WIFI: Khong ket noi duoc WiFi 'Shiori Coffee' trong 5000ms.
+W (6086) WIFI: => Chuyen sang Hotspot du phong!
+I (6086) wifi:flush txq
+I (6086) wifi:stop sw txq
+I (6086) wifi:lmac stop hw txq
+I (6136) wifi:mode : softAP (14:c1:9f:3b:5c:f9)
+I (6136) wifi:Total power save buffer number: 8
+I (6136) wifi:Init max length of beacon: 752/752
+I (6136) wifi:Init max length of beacon: 752/752
+W (6146) WIFI: >> Ket noi Hotspot 'EMNIST-CAM' mat khau '12345678'
+I (6146) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1
+W (6156) WIFI: >> Sau do mo trang:  http://192.168.4.1
+I (6156) APP: [wifi] free internal=122116 total=8442816
+I (6166) s3 ll_cam: DMA Channel=0
+I (6166) cam_hal: cam init ok
+I (6176) sccb-ng: pin_sda 4 pin_scl 5
+I (6176) sccb-ng: sccb_i2c_port=1
+I (6186) ov3640: Mismatch PID=0x3660
+I (6186) camera: Camera PID=0x3660 VER=0x00 MIDL=0x00 MIDH=0x00
+I (6186) camera: Detected OV3660 camera
+I (6186) camera: Detected camera at address=0x3c
+I (6496) cam_hal: PSRAM DMA mode disabled
+I (6496) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 64
+I (6496) cam_hal: Allocating 65536 Byte frame buffer in PSRAM
+I (6496) cam_hal: Allocating 65536 Byte frame buffer in PSRAM
+I (6506) cam_hal: Allocating 65536 Byte frame buffer in PSRAM
+I (6506) cam_hal: cam config ok
+I (6526) ov3660: Calculated VCO: 200000000 Hz, PLLCLK: 200000000 Hz, SYSCLK: 50000000 Hz, PCLK: 10000000 Hz
+I (6546) CAM: Camera OK (JPEG 640x480, 3 frame buffer)
+I (6556) CAM: Tuning: bri=1 con=1 sharp=2 denoise=0 ae=1
+I (6556) APP: [camera] free internal=99208 total=7288808
+I (6596) VISION: Buffer tien xu ly: SAT 875536 + 5x145920 byte + cache 25344 byte -> PSRAM OK
+I (6606) VISION: TFLite Micro OK (arena 96KB, input 28x28 int8, 47 classes)
+[STEP3_MODEL_BENCH] arena_cfg=98304 arena_used=45436 invoke_mean=44.78ms invoke_p50=44.82ms invoke_p95=45.35ms invoke_min=44.10ms invoke_max=45.60ms
+I (11346) APP: [vision_init] free internal=98812 total=5640768
+I (11356) CAM: Camera sensor flip: hmirror=1 vflip=0
+I (11506) TFT: ID04=00 00 00 01 | IDD3=FF FF FF FF
+I (11676) TFT: ILI9341 OK (320x240, SPI2 40MHz, SCK=41 MOSI=40 CS=39 DC=42 BLK=21)
+I (11676) APP: [tft_init] free internal=92292 total=5634248
+I (11676) WEB: Web chinh: port 80
+I (11676) WEB: Stream camera: port 81 (~10 fps) - MO TRUC TIEP: http://<IP>:81/stream
+I (11686) APP: [web_server] free internal=72092 total=5612696
+I (11686) APP: [vision_task] free internal=61492 total=5602096

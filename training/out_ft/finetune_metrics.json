@@ -1,0 +1,111 @@
+{
+  "name": "char_M_ft",
+  "base_model": "/content/drive/MyDrive/CE340/out/char_M_float.h5",
+  "base_tflite": "/content/drive/MyDrive/CE340/out/char_M_int8.tflite",
+  "dataset": "/content/dataset_cam/dataset_camera_v2",
+  "camera_stats": {
+    "total": 235,
+    "from_preview": 235,
+    "from_raw": 0,
+    "skipped": 0,
+    "classes_present": 47
+  },
+  "split": {
+    "cam_train": 188,
+    "cam_val_holdout": 47,
+    "cam_pool_aug": 2444,
+    "emnist_mix": 20000,
+    "emnist_test": 5000,
+    "single_sample_classes": []
+  },
+  "train": {
+    "epochs": 12,
+    "batch": 128,
+    "lr": 0.0002,
+    "cam_repeat": 12,
+    "seconds": 13.7,
+    "best_val_acc": 0.8723404407501221
+  },
+  "float32": {
+    "cam_val_before": 0.7659574468085106,
+    "cam_val_after": 0.8723404255319149,
+    "cam_val_delta_pp": 10.63829787234043,
+    "emnist_test_before": 0.8954,
+    "emnist_test_after": 0.8964,
+    "emnist_test_delta_pp": 0.10000000000000009
+  },
+  "int8": {
+    "bytes": 213152,
+    "kb": 208.2,
+    "cam_val_before": 0.7659574468085106,
+    "cam_val_after": 0.8085106382978723,
+    "cam_val_delta_pp": 4.255319148936165,
+    "emnist_test_before": 0.8924,
+    "emnist_test_after": 0.8978,
+    "emnist_test_delta_pp": 0.5400000000000071,
+    "input_quant": [
+      0.003921568859368563,
+      -128
+    ],
+    "output_quant": [
+      0.00390625,
+      -128
+    ],
+    "ops": [
+      "CONV_2D",
+      "FULLY_CONNECTED",
+      "MAX_POOL_2D",
+      "RESHAPE",
+      "SOFTMAX"
+    ]
+  },
+  "class_counts_cam": {
+    "0": 5,
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 5,
+    "9": 5,
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5,
+    "E": 5,
+    "F": 5,
+    "G": 5,
+    "H": 5,
+    "I": 5,
+    "J": 5,
+    "K": 5,
+    "L": 5,
+    "M": 5,
+    "N": 5,
+    "O": 5,
+    "P": 5,
+    "Q": 5,
+    "R": 5,
+    "S": 5,
+    "T": 5,
+    "U": 5,
+    "V": 5,
+    "W": 5,
+    "X": 5,
+    "Y": 5,
+    "Z": 5,
+    "a": 5,
+    "b": 5,
+    "d": 5,
+    "e": 5,
+    "f": 5,
+    "g": 5,
+    "h": 5,
+    "n": 5,
+    "q": 5,
+    "r": 5,
+    "t": 5
+  }
+}

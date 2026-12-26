@@ -1,0 +1,59 @@
+[1/4] Dang nap va chuan hoa 18,800 mau EMNIST test tu: D:\01_HocTap_NghienCuu\01_DaiHoc\DoAn_MonHoc\CE340\TinyML_Handwriting\emnist_balanced\emnist_balanced.npz
+      Xong trong 0.9s | shape=(18800, 28, 28), classes=47
+
+[2/4] DANH GIA DONG NHAT TREN 18,800 MAU EMNIST BALANCED TEST:
+Model        |  INT8 KB |  FP32 Acc |  INT8 Acc |  Drop(pp) | MacroF1_I8 |  Top3_I8
+----------------------------------------------------------------------------------
+char_S       |    113.1 |    89.53% |    89.40% |     +0.12 |     89.16% |   99.22%
+char_M       |    208.2 |    89.73% |    89.55% |     +0.18 |     89.38% |   99.14%
+char_L       |    217.4 |    89.65% |    89.54% |     +0.12 |     89.29% |   99.15%
+char_XL      |    255.8 |    90.05% |    90.09% |     -0.03 |     89.97% |   99.30%
+char_M_ft    |    208.2 |    89.65% |    89.57% |     +0.07 |     89.46% |   99.10%
+
+[3/4] PHAN TICH LOI CHI TIET CUA char_M_ft INT8 (n=18,800):
+  -- Top 15 cap nham lan nhieu nhat --
+     'O' -> '0': 188/400 (47.0%)
+     'L' -> '1': 185/400 (46.2%)
+     'F' -> 'f': 153/400 (38.2%)
+     'q' -> '9': 122/400 (30.5%)
+     'I' -> '1': 118/400 (29.5%)
+     'f' -> 'F': 114/400 (28.5%)
+     'g' -> '9':  67/400 (16.8%)
+     '0' -> 'O':  66/400 (16.5%)
+     'L' -> 'I':  53/400 (13.2%)
+     '1' -> 'I':  51/400 (12.8%)
+     'g' -> 'q':  34/400 (8.5%)
+     '2' -> 'Z':  34/400 (8.5%)
+     '1' -> 'L':  34/400 (8.5%)
+     '9' -> 'q':  31/400 (7.8%)
+     '5' -> 'S':  24/400 (6.0%)
+
+  -- Thong ke rieng cac cum de nham (g/q/9, O/0, I/1/L, f/F) --
+  * Cum g/q/9:
+     'g': dung 262/400 (Recall=65.5%, F1=74.1%) | nham trong cum: ->q:34, ->9:67
+     'q': dung 233/400 (Recall=58.2%, F1=65.9%) | nham trong cum: ->g:20, ->9:122
+     '9': dung 354/400 (Recall=88.5%, F1=74.7%) | nham trong cum: ->g:13, ->q:31
+  * Cum O/0:
+     'O': dung 207/400 (Recall=51.7%, F1=61.1%) | nham trong cum: ->0:188
+     '0': dung 326/400 (Recall=81.5%, F1=69.7%) | nham trong cum: ->O:66
+  * Cum I/1/L:
+     'I': dung 256/400 (Recall=64.0%, F1=66.2%) | nham trong cum: ->1:118, ->L:14
+     '1': dung 313/400 (Recall=78.2%, F1=61.5%) | nham trong cum: ->I:51, ->L:34
+     'L': dung 157/400 (Recall=39.2%, F1=50.5%) | nham trong cum: ->I:53, ->1:185
+  * Cum f/F:
+     'f': dung 269/400 (Recall=67.2%, F1=64.8%) | nham trong cum: ->F:114
+     'F': dung 238/400 (Recall=59.5%, F1=63.1%) | nham trong cum: ->f:153
+
+[4/4] MO XE TAP CAMERA OV3660 HOLD-OUT (n=47):
+  Dataset camera_v2: {'total': 235, 'from_preview': 235, 'from_raw': 0, 'skipped': 0, 'classes_present': 47} | default seed=42, val_frac=0.2
+  Khop split voi seed=42: FP32=41/47 (87.23%) | INT8=38/47 (80.85%)
+  -- Danh sach chi tiet cac mau sai tren 47 anh Hold-out --
+     True='S' | FP32='5'(68.4%) | INT8='5'(68.0%) [Top2 INT8: '5':68.0%, 'S':23.8%] -> SAI CA 2 (raw/S/S_03.jpg)
+     True='O' | FP32='O'(52.6%) | INT8='0'(50.0%) [Top2 INT8: '0':50.0%, 'O':50.0%] -> ROT DO INT8 (raw/O/O_04.jpg)
+     True='7' | FP32='F'(25.4%) | INT8='F'(24.6%) [Top2 INT8: 'J':24.6%, 'F':24.6%] -> SAI CA 2 (raw/7/7_01.jpg)
+     True='q' | FP32='q'(46.9%) | INT8='9'(46.1%) [Top2 INT8: 'q':46.1%, '9':46.1%] -> ROT DO INT8 (raw/q/q_02.jpg)
+     True='J' | FP32='J'(29.0%) | INT8='7'(27.3%) [Top2 INT8: 'J':27.3%, '7':27.3%] -> ROT DO INT8 (raw/J/J_00.jpg)
+     True='9' | FP32='g'(92.5%) | INT8='g'(91.0%) [Top2 INT8: 'g':91.0%, '9':5.5%] -> SAI CA 2 (raw/9/9_03.jpg)
+     True='N' | FP32='H'(87.1%) | INT8='H'(84.8%) [Top2 INT8: 'H':84.8%, 'N':5.1%] -> SAI CA 2 (raw/N/N_00.jpg)
+     True='8' | FP32='B'(34.7%) | INT8='B'(37.5%) [Top2 INT8: 'B':37.5%, '8':26.2%] -> SAI CA 2 (raw/8/8_01.jpg)
+     True='5' | FP32='S'(52.7%) | INT8='S'(56.6%) [Top2 INT8: 'S':56.6%, '5':39.8%] -> SAI CA 2 (raw/5/5_04.jpg)
